@@ -8,8 +8,8 @@ layout: plain
 <div class="pattern-reading">
 <div class="pattern-spread">
 <section class="pattern-plate" aria-labelledby="pattern-106-title">
-<p class="pattern-meta"><a href="/patterns">A Pattern Language</a> · Pattern 106 · p. 517 · <span aria-label="two stars">**</span></p>
-<h1 class="pattern-title" id="pattern-106-title">Positive Outdoor Space</h1>
+<p class="pattern-meta"><a href="/patterns">A Pattern Language</a> · Pattern 106 · p. 517</p>
+<h1 class="pattern-title" id="pattern-106-title">Positive Outdoor Space<a class="pattern-stars" href="/patterns/using-this-book#asterisks" title="Two asterisks: the authors believe this pattern states a true invariant, a property of every good solution to the problem." aria-label="Two asterisks">**</a></h1>
 <figure class="pattern-figure"><img src="/assets/figures/positive-outdoor-space.svg" alt="Two plans of the same workshops. A hedge gives the open corner a garden-shaped enclosure and leaves a way out to the lane." width="420" height="440" /><figcaption>Original diagram. The buildings stay put. Follow the ground between them in each plan.</figcaption></figure>
 </section>
 <section class="pattern-commentary" aria-label="Reading the pattern">

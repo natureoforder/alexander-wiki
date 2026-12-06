@@ -37,7 +37,13 @@ HAND = {"window-place", "positive-outdoor-space"}
 MARKER = "<!-- GENERATED: full text below is rebuilt by scripts/build_patterns.py; edit above this line -->"
 CITATION = ("Christopher Alexander, Sara Ishikawa and Murray Silverstein, with Max Jacobson, Ingrid Fiksdahl-King and Shlomo Angel, "
             "<cite>A Pattern Language</cite> (Oxford University Press, 1977)")
-STAR_WORDS = {1: "One star", 2: "Two stars"}
+STAR_WORDS = {1: "One asterisk", 2: "Two asterisks"}
+# Hover text for the asterisks after a pattern's title: our summary of the
+# authors' own key in Using This Book (pp. xiv-xv).
+STAR_HINT = {
+    2: "Two asterisks: the authors believe this pattern states a true invariant, a property of every good solution to the problem.",
+    1: "One asterisk: the authors believe this pattern is progress toward an invariant, and that better variants can be found.",
+}
 SECTIONS = [("Towns", 1, 94), ("Buildings", 95, 204), ("Construction", 205, 253)]
 
 # --------------------------------------------------------------------------- sources
@@ -280,7 +286,10 @@ def finish_html(h: str, title: str) -> str:
 
 
 def stars_html(n: int) -> str:
-    return f' · <span aria-label="{STAR_WORDS[n]}">{"*" * n}</span>' if n else ""
+    if not n:
+        return ""
+    return (f'<a class="pattern-stars" href="/patterns/using-this-book#asterisks" title="{STAR_HINT[n]}" '
+            f'aria-label="{STAR_WORDS[n]}">{"*" * n}</a>')
 
 
 def section_of(num: int) -> str:
@@ -393,8 +402,8 @@ def write_pattern(p: dict, body: str, opening: str | None, desc: str, pats, titl
         page = (fm + f'<div class="pattern-reading pattern-full">\n'
                 f'<div class="pattern-spread">'
                 f'<section class="pattern-plate" aria-labelledby="t-{slug}">'
-                f'<p class="pattern-meta"><a href="/patterns">A Pattern Language</a> · <a href="/patterns#{section_of(num).lower()}">{section_of(num)}</a> · Pattern {num} · p. {first}{stars_html(p["stars"])}</p>'
-                f'<h1 class="pattern-title" id="t-{slug}">{html.escape(title)}</h1>{fig}{conn}{source}</section>'
+                f'<p class="pattern-meta"><a href="/patterns">A Pattern Language</a> · <a href="/patterns#{section_of(num).lower()}">{section_of(num)}</a> · Pattern {num} · p. {first}</p>'
+                f'<h1 class="pattern-title" id="t-{slug}">{html.escape(title)}{stars_html(p["stars"])}</h1>{fig}{conn}{source}</section>'
                 f"{text}</div>\n</div>\n")
     path.write_text(page)
 
@@ -431,6 +440,8 @@ def write_extra(slug, title, fname, start, end, desc, pats, titles) -> None:
     md = re.sub(r"^#+ .*$", "", md, count=1, flags=re.M)  # the page prints its own title
     md = staricon_to_divider(md)
     body_html = finish_html(link_plain_refs(map_links(pandoc(md)), pats), title)
+    if slug == "using-this-book":  # anchor for the asterisks after each pattern title
+        body_html = re.sub(r"<p>(?=[^<]*with two asterisks, or one asterisk)", '<p id="asterisks">', body_html, count=1)
     i = EXTRA_NAV.index(slug)
     nav = []
     if i > 0:

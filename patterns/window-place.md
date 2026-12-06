@@ -8,8 +8,8 @@ layout: plain
 <div class="pattern-reading">
 <div class="pattern-spread">
 <section class="pattern-plate" aria-labelledby="window-place">
-<p class="pattern-meta"><a href="/patterns">A Pattern Language</a> · Pattern 180 · p. 833 · <span aria-label="Two stars">**</span></p>
-<h1 class="pattern-title" id="window-place">Window Place</h1>
+<p class="pattern-meta"><a href="/patterns">A Pattern Language</a> · Pattern 180 · p. 833</p>
+<h1 class="pattern-title" id="window-place">Window Place<a class="pattern-stars" href="/patterns/using-this-book#asterisks" title="Two asterisks: the authors believe this pattern states a true invariant, a property of every good solution to the problem." aria-label="Two asterisks">**</a></h1>
 <figure class="pattern-figure">
 <img src="/assets/patterns/window-place.jpg" width="812" height="1091" alt="Two benches face one another in a deep recess, with a window between them." />
 <figcaption>Opening photograph, <cite>A Pattern Language</cite>, p. 833.</figcaption>

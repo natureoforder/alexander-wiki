@@ -266,6 +266,10 @@ body {
 .pattern-nav { font: 400 .7rem/1.8 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
 .pattern-text .pattern-nav-end { margin: 2.5rem 0 0; padding-top: 1rem; border-top: 1px solid var(--wiki-rule); }
 .pattern-essay { max-width: 42rem; }
+/* The authors' asterisks follow the title, as in the book; the hover gives their meaning. */
+.pattern-reading .pattern-title .pattern-stars { margin-left: .15em; font-size: 1.4em; line-height: 0; vertical-align: -.12em; letter-spacing: .04em; text-decoration: none; cursor: help; }
+.pattern-reading .pattern-title .pattern-stars:hover { color: var(--wiki-muted); }
+.pattern-text p[id] { scroll-margin-top: 5rem; }
 .pattern-essay .pattern-title { margin: 0 0 .5rem; font: 400 clamp(1.4rem,1.9vw,1.7rem)/1.15 var(--font-body); letter-spacing: .1em; text-transform: uppercase; }
 @media (max-width: 52rem) {
   .pattern-text { padding-top: 0; order: 1; }
