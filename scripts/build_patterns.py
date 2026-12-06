@@ -382,8 +382,8 @@ def write_pattern(p: dict, body: str, opening: str | None, desc: str, pats, titl
                f'<figcaption>Opening photograph, p. {first}.</figcaption></figure>') if opening and slug != "window-place" else ""
         page = (f"{head}\n{MARKER}\n"
                 f'<div class="pattern-spread pattern-full">'
-                f'<section class="pattern-plate"><p class="pattern-meta">The full pattern · p. {first}</p>{fig}{conn}</section>'
-                f"{text}</div>\n{source}\n</div>\n")
+                f'<section class="pattern-plate"><p class="pattern-meta">The full pattern · p. {first}</p>{fig}{conn}{source}</section>'
+                f"{text}</div>\n</div>\n")
     else:
         fig = (f'<figure class="pattern-figure pl-figure">{img_tag(opening, f"Opening photograph for {title}", lazy=False)}</figure>') if opening else ""
         fm = (f"---\ntitle: {json.dumps(title)}\n"
@@ -394,8 +394,8 @@ def write_pattern(p: dict, body: str, opening: str | None, desc: str, pats, titl
                 f'<div class="pattern-spread">'
                 f'<section class="pattern-plate" aria-labelledby="t-{slug}">'
                 f'<p class="pattern-meta"><a href="/patterns">A Pattern Language</a> · <a href="/patterns#{section_of(num).lower()}">{section_of(num)}</a> · Pattern {num} · p. {first}{stars_html(p["stars"])}</p>'
-                f'<h1 class="pattern-title" id="t-{slug}">{html.escape(title)}</h1>{fig}{conn}</section>'
-                f"{text}</div>\n{source}\n</div>\n")
+                f'<h1 class="pattern-title" id="t-{slug}">{html.escape(title)}</h1>{fig}{conn}{source}</section>'
+                f"{text}</div>\n</div>\n")
     path.write_text(page)
 
 

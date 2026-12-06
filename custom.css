@@ -229,6 +229,8 @@ body {
 .pattern-commentary > :last-child { margin-bottom: 0; }
 .pattern-source { max-width: 60ch; margin: 2.5rem 0 3rem; font-size: .95rem; line-height: 1.45; color: var(--wiki-muted); }
 .pattern-source p { margin: .6em 0; }
+/* On full-pattern pages the credit sits in the plate, under the connections. */
+.pattern-plate .pattern-source { margin: 3rem 0 0; }
 @media (max-width: 52rem) {
   .pattern-spread { grid-template-columns: minmax(0,1fr); gap: 1.5rem; max-width: 38rem; }
   .pattern-commentary { padding-top: 0; }
@@ -268,6 +270,7 @@ body {
   .pattern-text { padding-top: 0; order: 1; }
   .pattern-full .pattern-plate { display: contents; }
   .pattern-full .pattern-links { order: 2; }
+  .pattern-full .pattern-source { order: 3; }
   .pl-page { position: static; float: right; margin-left: .6em; line-height: inherit; }
 }
 /* Title filter on the patterns index (assets/patterns/search.js). */
