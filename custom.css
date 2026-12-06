@@ -513,5 +513,10 @@ body {
 .page-body .rendered-mdx .lead-figure img { display: block; width: auto; max-width: 100%; max-height: min(72vh, 36rem); margin: 0 auto; }
 .page-body .rendered-mdx .lead-figure figcaption { margin-top: .55rem; font-size: .95rem; line-height: 1.4; color: var(--wiki-muted); }
 
+/* Takeaway diagram: our hand-made SVG at the end of a concept page's summary. */
+.page-body .rendered-mdx .takeaway-figure { margin: 2rem 0 2.5rem; }
+.page-body .rendered-mdx .takeaway-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--wiki-rule); border-radius: 6px; }
+.page-body .rendered-mdx .takeaway-figure figcaption { margin-top: .55rem; font-size: .95rem; line-height: 1.4; color: var(--wiki-muted); }
+
 /* Search matches: Flowershow's default is a dark fill under black text. */
 .search-modal-highlight { background-color: color-mix(in srgb, var(--wiki-yellow) 60%, transparent) !important; color: inherit; border-radius: 1px; }

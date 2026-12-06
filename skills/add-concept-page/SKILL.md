@@ -50,10 +50,11 @@ image: /assets/figures/<book-slug>/<file>.jpg   # the lead figure; see Lead imag
 
 Under the `# Title`, before the first section: usually a lead figure (see Lead image).
 
-Sections, in order:
+Parts, in order (agreed with Rufus 6 Dec 2026; `concepts/sequences.md` is the model page). Patterns, not rules: big ideas get more room, small ones less.
 
-1. `## Alexander's view`: a short synthesis in our words. No invented exercises ("try it at a doorway"). Any editorial example is labelled as ours ("An example of ours, not Alexander's: ..."). Say where he is strong and where he is contested; do not soften claims he makes plainly.
-2. One `## In *<Book>*` section per book, containing verbatim blockquotes, each ending with an attribution line:
+1. **Our summary**, straight under the lead picture, with no heading. Usually one to four short paragraphs that give the whole idea concisely, ideally through one of his concrete examples; a reader should be able to stop there. A big idea (the fifteen properties, say) can run to a mini-essay of up to about 800 words, opening with a lead and a nut graf. One or two of his lines are welcome where they are the sharpest way to say it. No invented exercises ("try it at a doorway"): use his own examples, and label any of ours ("An example of ours, not Alexander's: ..."). Keep a good existing summary rather than rewriting it.
+2. **Takeaway diagram**, optional, closing the summary: a simple hand-made SVG in `assets/diagrams/` that carries the idea at a glance, with the emblem and `alexander.wiki` in the footer, in `<figure class="takeaway-figure">`. No "diagram of ours, not Alexander's" line: the emblem and URL make that obvious. See the takeaway-diagrams feature in Beads.
+3. **His words**, usually under `## In his own words` (the heading can vary): excerpts *woven* into a structure, never stacked. Question headings (`###`), one or two block quotes each (mostly 40-120 words, cut to his best sentences), joined by one- or two-sentence bridges that say who or what is meant or why this follows; delete a bridge that only restates the quote. Short phrases can run into our sentences, in quotation marks, copied from the source like any quote. Draw across books where it adds something. Roughly two thirds his. Scale to the idea: about 900 of his words on Sequences, fewer on most pages. Each block quote ends with an attribution line:
 
    ```markdown
    > Now make yourself comfortable. Not in some way which you can show to other people...
@@ -61,15 +62,19 @@ Sections, in order:
    > — *The Timeless Way of Building*, ch. 2, "The quality without a name", p. 32
    ```
 
-   For *A Pattern Language* use `pattern 12, "Community of 7000", p. 78`. Figures from the sources repo, where the book argues by image, go in the same section (see Figures).
-3. `## See also`: wikilinks or relative links, each with a one-line reason.
+   For *A Pattern Language* use `pattern 12, "Community of 7000", p. 78`. Figures from the sources repo, where the book argues by image, go here too (see Figures).
+4. `## Where there is debate`, when there is some: a short note, labelled as ours, on where others disagree or his evidence is thin. Say "debate", not "contested". Do not soften claims he makes plainly.
+5. `## See also`: wikilinks or relative links, each with a one-line reason.
+
+Older pages use `## Alexander's view` then `## In *<Book>*`; move them to this shape when you next work on them.
 
 ## Excerpts
 
 - Copy from the source markdown open in front of you (grep or Read in this session), never from memory.
 - `...` marks every elision, including a quote that starts mid-sentence (keep the source's lowercase) or joins non-adjacent passages. Do not silently end a sentence with a period the source does not have; cut to the last full clause or use `...`. A trailing `.` may stand for different closing punctuation (the one tolerance). A trailing quotation mark may not.
 - Cite the actual chapter number and title and the printed page where the quote starts (`pp. 175-176` is fine: the first page is checked). Cite `(footnote)` if the text is from a note.
-- Show quotes directly: plain blockquote, no accordion syntax, no per-excerpt heading. Typically 3-8 quotes; more if the material supports it, per Rufus's "excerpts liberally".
+- Show quotes directly: plain blockquote, no accordion syntax. Excerpt liberally, but woven (see Page shape).
+- The verifier checks block quotes only: grep the source for every run-in phrase yourself.
 - Bold within a quote sparingly and only editorially; the verifier strips it. Keep source italics.
 - One paragraph per line, never hard-wrapped.
 
@@ -154,9 +159,9 @@ Update `concepts/index.md` (keep its order, star core terms), link the page from
 
 ## Lessons from the pilot pages (26 Nov)
 
-The three pilots (`concepts/quality-without-a-name.md`, `concepts/centers.md`, `concepts/levels-of-scale.md`) are the reference pages. Match their shape and voice.
+The three pilots (`concepts/quality-without-a-name.md`, `concepts/centers.md`, `concepts/levels-of-scale.md`) were the first reference pages; for shape, follow `concepts/sequences.md` (6 Dec).
 
-- **Quotation share.** Aim for roughly two thirds of the words to be Alexander's.
+- **Quotation share.** Roughly two thirds Alexander's in the his-words section.
 - **Every quote reads on its own** or follows a one-line lead-in that sets it up. Elide only whole sentences.
 - **Figures: re-crop from the PDF.** The automatic crops in `figures/bulk/` are low-resolution and sometimes split. Render the page with `pdftoppm`, crop, and check each image against the page. Save to `assets/figures/<book>/` with caption and page.
 - **Verified readings.** Record each OCR fix in the book's `quality/verified-readings.json`. NoO books use `{"lines": [...], "replacement": "..."}`; TWB uses `["wrong", "right"]` pairs, and a page may now carry several. Copy an existing entry as the template.
