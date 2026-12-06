@@ -20,7 +20,8 @@ Attribution line (last line of the blockquote):
     > — *The Phenomenon of Life*, ch. 5, "Fifteen Fundamental Properties", p. 150
     > — *A Pattern Language*, pattern 12, "Community of 7000", p. 78
 The italic title picks the book. `ch. N` picks markdown/NN-*.md; `pattern NNN`
-picks markdown/patterns/NNN-*.md. With no chapter, the whole book is searched
+picks markdown/patterns/NNN-*.md. For *A City is Not a Tree*, `part 1` or
+`part 2` picks the part. With no chapter, the whole book is searched
 and a WARNING is printed. `p. N` / `pp. N-M` is the printed page where the
 quote starts.
 
@@ -59,6 +60,7 @@ WORK_SOURCES = {
     "nature-of-order-2": "nature-of-order-02-the-process-of-creating-life",
     "nature-of-order-3": "nature-of-order-03-a-vision-of-a-living-world",
     "nature-of-order-4": "nature-of-order-04-the-luminous-ground",
+    "a-city-is-not-a-tree": "a-city-is-not-a-tree",
 }
 
 # italic title in an attribution line -> book slug
@@ -69,6 +71,7 @@ WORK_TITLES = {
     "The Process of Creating Life": "nature-of-order-2",
     "A Vision of a Living World": "nature-of-order-3",
     "The Luminous Ground": "nature-of-order-4",
+    "A City is Not a Tree": "a-city-is-not-a-tree",
 }
 
 MIN_SEGMENT_LEN = 12
@@ -137,6 +140,8 @@ def find_chapter_file(work: str, ch: str | None, pattern: str | None):
     d = SOURCES / WORK_SOURCES[work] / "markdown"
     if pattern is not None:
         return sorted((d / "patterns").glob(f"{int(pattern):03d}-*.md"))
+    if work == "a-city-is-not-a-tree":
+        return sorted(d.glob(f"part-{ch}.md")) if ch else None
     if ch is not None:
         return sorted(d.glob(f"{int(ch):02d}-*.md"))
     return None
@@ -181,7 +186,7 @@ def parse_attribution(attr: str):
     m = re.search(r"\*([^*]+)\*", attr)
     if m:
         title = m.group(1).strip()
-    ch = re.search(r"\bch\.?\s*(\d+)", attr)
+    ch = re.search(r"\bch\.?\s*(\d+)", attr) or re.search(r"\bpart\s+([12])\b", attr)
     pat = re.search(r"\bpattern\s+(\d+)", attr, re.I)
     pg = re.search(r"\bpp?\.\s*(\d+)", attr)
     return (
