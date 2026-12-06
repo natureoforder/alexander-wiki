@@ -22,6 +22,8 @@ Sketch a courtyard or the space beside your front door. Shade the buildings. On 
 
 The earlier pattern [Positive Outdoor Space](../patterns/positive-outdoor-space.md) takes up a particular design problem at the scale of a garden or a square. Positive space is the more general property. Alexander finds it between the leaves of a carved ornament and even between a chair’s structural members.[^4] [Explore all fifteen properties](fifteen-properties.md)
 
+See also [piecemeal growth](piecemeal-growth.md).
+
 [^1]: Christopher Alexander, *The Phenomenon of Life*, ch. 5, pp. 173–175. The photographs and drawing of the tea bowl are on p. 174.
 
 [^2]: *The Phenomenon of Life*, ch. 5, pp. 175–178, especially the discussion of circulation spaces on p. 176.

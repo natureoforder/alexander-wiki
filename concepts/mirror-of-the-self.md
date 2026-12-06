@@ -20,6 +20,8 @@ Now return to the doorways. Where did your eye settle? Which details did the oth
 
 The comparison offers a way into the older question of what we mean when we describe a place as good. [The quality without a name](quality-without-a-name.md)
 
+See also [value is objective](value-is-objective.md), [the “I”](the-i.md) and [pleasing yourself](pleasing-yourself.md).
+
 [^1]: Christopher Alexander, *The Phenomenon of Life*, ch. 8, pp. 316–319. The pictured objects appear on p. 317.
 
 [^2]: *The Phenomenon of Life*, ch. 8, pp. 314–318. Alexander gives his reported result for the salt shaker and discusses the reasoning of people who chose the bottle on p. 317.

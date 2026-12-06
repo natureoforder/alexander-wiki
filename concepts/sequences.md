@@ -140,6 +140,9 @@ A written sequence is never the whole story, though.
 - [Structure-preserving transformations](structure-preserving-transformations.md): what each step of a good sequence has to be.
 - [Centers](centers.md): what each step makes.
 - [Patterns](patterns.md): the steps of a sequence, in the earlier books.
+- [Living process](living-process.md): the single step a sequence repeats.
+- [Pattern language](pattern-language.md): patterns ordered from large to small, an early form of sequence.
+- [Every part unique](every-part-unique.md): why the same sequence never gives the same building twice.
 
 [^1]: Christopher Alexander, *The Nature of Order*, Book Two, *The Process of Creating Life*, ch. 11, pp. 300–301. Alexander returns to the Julian Street Inn to explain why the courtyards had to come early; see [In his own words](#in-his-own-words) below.
 

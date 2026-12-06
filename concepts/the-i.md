@@ -167,6 +167,10 @@ His instinct, he adds, goes towards “the metaphysical and physical model, not 
 - [Wholeness](wholeness.md): the structure whose life the I is meant to explain.
 - [Not-separateness](not-separateness.md): the felt continuity between a thing and its world, as one of the fifteen properties.
 - [The quality without a name](quality-without-a-name.md): where the search began, in *The Timeless Way of Building*.
+- [Value is objective](value-is-objective.md): the shared judgments this page tries to explain.
+- [The mechanistic world-picture](mechanistic-world-picture.md): the picture with no “I” in it.
+- [Color and inner light](color-and-inner-light.md): where he thought the I comes nearest to being seen.
+- [Pleasing yourself](pleasing-yourself.md): what the I asks of someone making a thing.
 
 [^1]: Christopher Alexander, *The Nature of Order*, Book Four, *The Luminous Ground*, ch. 3, pp. 50–54.
 

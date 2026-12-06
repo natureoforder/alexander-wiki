@@ -15,6 +15,8 @@ A different problem arose in a proposal for marble floors in the Athens Megaron.
 
 For a project of your own, choose one decision that depends on seeing two things together. Which pieces must be in place for that judgment? Who can still move them then? At West Dean, full-size cardboard columns gave builders just such a moment. [Making a living center at West Dean](making-living-centers.md)
 
+See also [the modern building process](../concepts/modern-building-process.md) and [the architect-builder](../concepts/architect-builder.md).
+
 [^1]: Christopher Alexander, *The Nature of Order*, Book Two, *The Process of Creating Life*, ch. 19, pp. 517–518. The client wanted to fit houses into a wetland landscape.
 
 [^2]: *The Process of Creating Life*, ch. 19, pp. 518–519, including section 7 on the separation of design and construction.

@@ -11,6 +11,6 @@ Alexander’s example of a decorated Persian bowl poses a practical question: wh
 
 Imagine laying a brick border around an old tree. A slight change of angle at each joint might hold the curve more faithfully than a row of identical joints with one awkward gap at the end.
 
-See also [alternating repetition](alternating-repetition.md) and [the fifteen properties](fifteen-properties.md).
+See also [every part unique](every-part-unique.md), [alternating repetition](alternating-repetition.md) and [the fifteen properties](fifteen-properties.md).
 
 [^1]: Christopher Alexander, *The Nature of Order*, Book One, *The Phenomenon of Life*, chapter 5, pp. 210–217.

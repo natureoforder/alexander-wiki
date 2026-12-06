@@ -18,6 +18,8 @@ The teachers wanted the high-school classrooms to feel like separate homes. They
 
 [See how the team laid out the campus](../practice/eishin-campus.md)
 
+See also [living process](living-process.md).
+
 [^1]: Christopher Alexander, *The Nature of Order*, Book Three, *A Vision of a Living World*, ch. 8, pp. 269–270. The teacher’s account appears in the account of the community interviews.
 
 [^2]: Alexander, *The Nature of Order*, Book Two, *The Process of Creating Life*, ch. 14, pp. 370–374. Alexander distinguishes the feeling a work elicits from the designer’s wish to express an emotion.

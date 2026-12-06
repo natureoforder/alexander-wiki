@@ -38,6 +38,8 @@ The observations below are prompts to try with an object or place of your own. T
 
 Try the doorway again with just two properties in mind. First draw its **boundary**, including the depth of the step. Then draw the **positive space** on either side of it. In the second drawing a detail you took for decoration may turn out to shape the place a person occupies while waiting for the door to open. This is one way to use Alexander’s vocabulary to discover something you had overlooked.
 
+See also [living structure](living-structure.md), [color and inner light](color-and-inner-light.md) and [form language](form-language.md).
+
 [^1]: Christopher Alexander, *The Phenomenon of Life*, ch. 5, pp. 143–145, 236–241. The discussion of the properties’ interdependence includes a matrix on p. 238.
 
 [^2]: *The Phenomenon of Life*, ch. 5, sections 2.1–2.15, pp. 145–235. The field observations here are the wiki’s illustrative examples.

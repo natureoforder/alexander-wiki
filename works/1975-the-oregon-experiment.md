@@ -23,7 +23,7 @@ The planning process Alexander and his colleagues proposed for the University of
 
 ## Why it matters
 
-The third volume of the series that includes *The Timeless Way of Building* and *A Pattern Language*, and the first to show a pattern language used by a real institution. It is Alexander's earliest full account of planning as a process of growth rather than a blueprint, an idea he returned to in *A New Theory of Urban Design* and *The Nature of Order*, Book 2.
+The third volume of the series that includes *The Timeless Way of Building* and *A Pattern Language*, and the first to show a pattern language used by a real institution. It is Alexander's earliest full account of planning as a process of growth rather than a blueprint, an idea he returned to in *A New Theory of Urban Design* and *The Nature of Order*, Book 2. See [Piecemeal growth](../concepts/piecemeal-growth.md).
 
 ## Contents
 

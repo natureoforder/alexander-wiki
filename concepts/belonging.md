@@ -149,6 +149,8 @@ What he has tried to show, he says at the end, is “a perfect ease that makes a
 - [Deep interlock and ambiguity](deep-interlock-and-ambiguity.md): the geometry of private and public touching.
 - [Mirror of the self](mirror-of-the-self.md): his test for whether a thing is like us.
 - [The quality without a name](quality-without-a-name.md): the same freedom, in the earlier books.
+- [People shaping their own places](people-shaping-their-own-places.md): how a place comes to be ours.
+- [Being alive](being-alive.md): the freedom in ourselves that such places allow.
 
 [^1]: Christopher Alexander, *The Nature of Order*, Book Three, *A Vision of a Living World*, ch. 1, section 2, pp. 34–35.
 

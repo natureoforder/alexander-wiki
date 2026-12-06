@@ -40,6 +40,8 @@ This wiki exercise adapts the Eishin method for a shared courtyard or garden. Br
 
 Christopher Alexander, *The Nature of Order*, Book Three, *A Vision of a Living World* (2005), chapter 5, sections 7 and 7A, pp. 173–181. The two systems of centers are on pp. 173–175, the model and the reversal on pp. 175–177, and the site work, drawings and completed first stage on pp. 177–181. For the interviews that produced the school’s pattern language, read chapter 8, pp. 269–273. The authors' own account of the campus, with photographs, is in the Living Neighborhoods edition: [Eishin campus](/living-neighborhoods/examples/eishin-campus).
 
+See also [people shaping their own places](../concepts/people-shaping-their-own-places.md) and [being alive](../concepts/being-alive.md).
+
 [^1]: Alexander, *A Vision of a Living World*, ch. 5, p. 173. A teacher drew the connections between the places the school wanted.
 
 [^2]: *A Vision of a Living World*, ch. 5, pp. 174–175. Compare the diagram of the land with the teacher’s sketch on p. 173.

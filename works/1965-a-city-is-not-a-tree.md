@@ -26,7 +26,7 @@ A two-part essay contrasting "natural" cities, which grew over time, with "artif
 
 ## Why it matters
 
-Alexander's most widely cited essay, still read in planning, network science and software. It marks his turn from the decomposition method of *Notes on the Synthesis of Form*, which produced tree-like hierarchies, towards overlapping structure, the line of thought that leads to the network of patterns and later to the overlapping centers of *The Nature of Order*.
+Alexander's most widely cited essay, still read in planning, network science and software. It marks his turn from the decomposition method of *Notes on the Synthesis of Form*, which produced tree-like hierarchies, towards overlapping structure, the line of thought that leads to the network of patterns and later to the overlapping centers of *The Nature of Order*. [Semilattice](../concepts/semilattice.md) explains the idea, with his diagrams.
 
 ## Source and credits
 

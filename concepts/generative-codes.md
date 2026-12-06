@@ -23,6 +23,8 @@ A second decision belongs to the people using the code. The authors invite them 
 - Christopher Alexander, *The Nature of Order*, Book Two, *The Process of Creating Life*, chapter 11, “The Sequence of Unfolding,” pp. 299–322. Start with pp. 300–301 for the argument about order, then compare the different apartment layouts on pp. 313–316.
 - [Living Neighborhoods](../living-neighborhoods/index.md) collects the practical material for residents, builders and designers.
 
+See also [pattern language](pattern-language.md), [people shaping their own places](people-shaping-their-own-places.md), [the architect-builder](architect-builder.md) and [the modern building process](modern-building-process.md).
+
 [^1]: Alexander, *The Process of Creating Life*, ch. 11, pp. 307–312. Follow the garden as the apartment complex takes shape.
 
 [^2]: *The Process of Creating Life*, ch. 11, pp. 313–316. Endnote 7 gives the fate of the proposed sequence in Pasadena.

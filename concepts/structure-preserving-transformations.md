@@ -16,6 +16,8 @@ How could a series of builders work on St Mark’s Square in Venice without anyo
 
 Try the same question at the scale of a room. Imagine a window recess where someone often drags a chair to read. A seat fitted into the recess could strengthen a place the room already offers. Before deciding on its depth, walk past it and sit down. Does it give the reader enough room? Does it still leave the way through the room easy to use? [Window Place](../patterns/window-place.md)
 
+See also [living process](living-process.md), [living structure](living-structure.md), [ornament and function](ornament-and-function.md), [form language](form-language.md) and [the modern building process](modern-building-process.md).
+
 [^1]: Christopher Alexander, *The Nature of Order*, Book Two, *The Process of Creating Life*, ch. 2, pp. 52–54. The first drawings appear on p. 52.
 
 [^2]: *The Process of Creating Life*, ch. 9, pp. 252–255. The sequence on pp. 253–254 pairs historical configurations with Alexander’s interpretation of their latent centers.

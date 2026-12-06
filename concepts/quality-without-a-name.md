@@ -171,3 +171,4 @@ Eighty-nine chose the Bangkok house; twenty-one said the question made no sense 
 - [The mirror of the self](mirror-of-the-self.md): his later, sharper test for which of two things has more life.
 - [Being alive](being-alive.md): *The Timeless Way*'s next chapter, on the quality in our own lives.
 - [Value is objective](value-is-objective.md): the wider claim that judgements of relative life can be true or false.
+- [The gate](the-gate.md): how *The Timeless Way* says you reach it, by learning a language and then leaving it.

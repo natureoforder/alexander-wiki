@@ -14,6 +14,8 @@ A **pattern** names a design problem that turns up in many places and describes 
 
 Try reading [Window Place](../patterns/window-place.md) this way. What relationship among the seat, the daylight and the rest of the room would you want to keep if you had to build the window in a different house? Compare the answer with the authors’ examples, or [browse the 253 patterns](../patterns/index.md).
 
+See also [pattern language](pattern-language.md), [every part unique](every-part-unique.md), [form language](form-language.md), [piecemeal growth](piecemeal-growth.md) and [the gate](the-gate.md).
+
 [^1]: Christopher Alexander, Sara Ishikawa, Murray Silverstein and collaborators, *A Pattern Language* (1977), “Choosing a Language for Your Project,” pp. xxxv–xxxvii. Follow the path across the original corner of the platform in the builder’s account.
 
 [^2]: *A Pattern Language*, “A Pattern Language,” pp. x–xiv, on the structure of a pattern and its links to larger and smaller patterns. Compare the use of the tree in the porch account on p. xxxvi.

@@ -19,7 +19,7 @@ A public debate at Harvard between Alexander and Peter Eisenman, the leading the
 
 ## Why it matters
 
-It is the most direct confrontation on record between Alexander's position and the mainstream of late-twentieth-century architectural culture, and a short, lively way into his idea that feeling and harmony are real and shared, not matters of taste.
+It is the most direct confrontation on record between Alexander's position and the mainstream of late-twentieth-century architectural culture, and a short, lively way into his idea that feeling and harmony are real and shared, not matters of taste. That idea has its own page: [Value is objective](../concepts/value-is-objective.md).
 
 ## Source and credits
 

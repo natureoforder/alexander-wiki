@@ -151,3 +151,4 @@ Of the fifteen properties, which he had observed for years before he understood 
 - [Living structure](living-structure.md): a wholeness in which centers help each other densely.
 - [Structure-preserving transformations](structure-preserving-transformations.md): how a new center is made by strengthening one already latent in the whole.
 - [Patterns](patterns.md): Book Two later redefines a pattern as a rule for making a kind of center.
+- [Ornament and function](ornament-and-function.md): both are made of centers, and are one thing.
