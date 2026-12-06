@@ -81,7 +81,7 @@ def load_patterns() -> dict[int, dict]:
 def site_titles() -> dict[int, str]:
     """Titles as already set in the index, so page titles match the index."""
     titles = {}
-    for m in re.finditer(r"^\| (\d+) \| (?:\[)?(.+?)(?:\]\([^)]*\))? \| (\d+) \|$", (OUT / "index.md").read_text(), re.M):
+    for m in re.finditer(r"^\| (\d+) \| (?:\[)?(.+?)(?:\]\([^)]*\))?(?: (?:\\\*)+)? \| (\d+) \|$", (OUT / "index.md").read_text(), re.M):
         titles[int(m.group(1))] = m.group(2)
     return titles
 
@@ -288,8 +288,13 @@ def finish_html(h: str, title: str) -> str:
 def stars_html(n: int) -> str:
     if not n:
         return ""
-    return (f'<a class="pattern-stars" href="/patterns/using-this-book#asterisks" title="{STAR_HINT[n]}" '
+    return (f'<a class="pattern-stars" href="/patterns?stars={n}" title="{STAR_HINT[n]}" '
             f'aria-label="{STAR_WORDS[n]}">{"*" * n}</a>')
+
+
+def star_md(n: int) -> str:
+    """The asterisks after a title in the index (escaped so they stay literal)."""
+    return " " + "\\*" * n if n else ""
 
 
 def section_of(num: int) -> str:
@@ -464,8 +469,8 @@ def write_extra(slug, title, fname, start, end, desc, pats, titles) -> None:
 def link_index(pats, titles) -> None:
     idx = OUT / "index.md"
     t = idx.read_text()
-    t = re.sub(r"^\| (\d+) \| (?:\[)?(.+?)(?:\]\([^)]*\))? \| (\d+) \|$",
-               lambda m: f"| {m.group(1)} | [{m.group(2)}](/patterns/{pats[int(m.group(1))]['slug']}) | {m.group(3)} |", t, flags=re.M)
+    t = re.sub(r"^\| (\d+) \| (?:\[)?(.+?)(?:\]\([^)]*\))?(?: (?:\\\*)+)? \| (\d+) \|$",
+               lambda m: f"| {m.group(1)} | [{m.group(2)}](/patterns/{pats[int(m.group(1))]['slug']}){star_md(pats[int(m.group(1))]['stars'])} | {m.group(3)} |", t, flags=re.M)
     idx.write_text(t)
 
 

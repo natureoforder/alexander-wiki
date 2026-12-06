@@ -281,6 +281,11 @@ body {
 /* Title filter on the patterns index (assets/patterns/search.js). */
 .pattern-filter { display: block; width: 100%; max-width: 24rem; margin: 1.2rem 0 .4rem; padding: .45rem .1rem; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; color: var(--ink); font: 400 1.1rem/1.3 var(--font-body); }
 .pattern-filter:focus { outline: none; border-bottom-width: 2px; }
+.pattern-stars-filter { margin: .6rem 0 .3rem; font: 400 .7rem/1.6 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--wiki-muted); }
+.pattern-stars-filter a { color: inherit; }
+.pattern-stars-filter button { padding: 0 .25em; border: 0; background: none; color: var(--ink); font: 400 1.5em/1 var(--font-body); letter-spacing: .04em; cursor: pointer; vertical-align: -.15em; }
+.pattern-stars-filter button:last-of-type { font: inherit; vertical-align: baseline; }
+.pattern-stars-filter button[aria-pressed="true"] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; background: color-mix(in srgb, var(--wiki-yellow) 60%, transparent); }
 .pattern-filter-count { margin: 0 0 1rem; font: 400 .66rem/1.4 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--wiki-muted); }
 
 /* Long primary-source passages retain the author's own changes of emphasis. */
