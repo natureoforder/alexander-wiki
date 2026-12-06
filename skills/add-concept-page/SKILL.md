@@ -80,6 +80,8 @@ Older pages use `## Alexander's view` then `## In *<Book>*`; move them to this s
 
 ## Figures
 
+**Be generous with his pictures** (Rufus, 6 Dec). If an excerpt mentions an illustration, or sits beside one in the book, show it next to the quote. Then look across all the books for others that make the same point: the embryo pictures on `concepts/sequences.md` come from chapters the excerpts don't quote. Roughly one picture a section is a good feel, where good ones exist. Use `<figure class="excerpt-figure">`, and wrap several in `<div class="figure-strip">` (three across) or `figure-strip figure-strip--two`.
+
 Where the book argues by image (the fifteen properties, Timeless Way plates), include the figure. Sources: `<book>/markdown/figures/` (Nature of Order: `figures/bulk/pdf-NNNN-NN.jpg`, `figures/chapter-07/`; Timeless Way: `figures/pdf-NNNN-N.jpg`) and `pattern-language/markdown/media/`. Copy the file into `assets/figures/<book-slug>/` with a meaningful name, then:
 
 ```markdown

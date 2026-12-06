@@ -30,6 +30,10 @@ The Julian Street Inn is a shelter for homeless people in San Jose. In chapter 1
 >
 > — *The Process of Creating Life*, ch. 10, "Always Making Centers", p. 284
 
+<div class="figure-strip"><figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-julian-sketch-1.jpg" alt="A road junction with a curved building block hatched beside it." loading="lazy" /><figcaption>1. “Getting the position of the building in relation to the site.”</figcaption></figure><figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-julian-sketch-2.jpg" alt="Two hatched squares, the courtyards, inside the curve of the site." loading="lazy" /><figcaption>2. “Conceiving two courtyards, in relation to the curved site boundary, and the existing shed.”</figcaption></figure><figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-julian-sketch-3.jpg" alt="The building mass hatched around two open courtyards." loading="lazy" /><figcaption>3. “Getting the shape of the building from the curve of the street, with the dining hall (marked dark) then formed as the major center, which strengthens the rest.”</figcaption></figure><figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-julian-sketch-4.jpg" alt="The curved building with a dark block, the dining hall, between the courtyards." loading="lazy" /><figcaption>4. “Emphasizing the main dining hall through shape and position, as a strong center.”</figcaption></figure><figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-julian-sketch-5.jpg" alt="A dotted line, the arcade, following the inside of the curved building." loading="lazy" /><figcaption>5. “Forming the interior arcade as a strong center.”</figcaption></figure><figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-julian-site-plan.jpg" alt="Plan of the finished inn: a curved building around two courtyards with the dining hall between them." loading="lazy" /><figcaption>“Site plan of the finished building.”</figcaption></figure></div>
+
+*The five illustrations he refers to, and the building they led to. The Process of Creating Life, ch. 10, pp. 283–285.*
+
 A chapter later he comes back to say why that order mattered.
 
 > If the dining hall had been placed first it might have been placed anywhere, and the courtyards would then have had more difficulty finding their most useful size and proper shape. ... Altogether, in every process aimed at getting life, centers must be created in the right order.
@@ -43,6 +47,10 @@ His first model is the embryo.
 > When an embryo grows, it must grow in a certain order — a preordained order. If the events were to occur in another order (or if artificially altered to force events to occur in another order) the effects would be disastrous. Instead of orderly form, we would get chaos, monsters. ... In an evolving whole, one thing follows from another. One kind of pattern has to be laid down first, so that another kind of pattern can be introduced to it, can be laid down to complete it.
 >
 > — *The Process of Creating Life*, ch. 11, "The Sequence of Unfolding", p. 300
+
+<div class="figure-strip figure-strip--two"><figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-frog-embryo-seventeen-stages.jpg" alt="A chart of seventeen drawings, from a single frog egg through dividing cells to an embryo with a tail bud." loading="lazy" /><figcaption>“Seventeen stages in the development of a frog’s embryo.” <em>The Process of Creating Life</em>, ch. 1, p. 25.</figcaption></figure><figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-mouse-foot-unfolding.jpg" alt="Five images of a mouse forelimb, from a blurred spot at 11 days to a foot with separate toes at 15 days." loading="lazy" /><figcaption>“Differentiation in a growing embryo. The unfolding foot of a mouse between the 11th and the 15th day.” <em>The Process of Creating Life</em>, ch. 6, p. 197.</figcaption></figure></div>
+
+<figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-shepherds-purse-seed.jpg" alt="Eight stages of a plant embryo in green, from a fertilized egg through globular and heart shapes to the mature embryo folded in its seed." loading="lazy" /><figcaption>“Development of an angiosperm seed: Shepherd’s Purse.” <em>The Process of Creating Life</em>, ch. 1, p. 34.</figcaption></figure>
 
 His second is the chant by which the boat builders of Samoa made a war canoe, line by line, beginning “First find your tree.”
 
@@ -62,6 +70,8 @@ The garden should come first, “in the best and most beautiful place”, and th
 >
 > — *The Process of Creating Life*, ch. 11, "The Sequence of Unfolding", p. 302
 
+<figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/overview-upham-garden-to-house.jpg" alt="A terraced hillside garden in flower, and the pale house later built into the slope behind it." loading="lazy" /><figcaption>Garden before house: the Upham house in Berkeley. Left, the garden Alexander found on the site; right, the house he shaped and placed to keep it. <em>The Process of Creating Life</em>, appendix, pp. 573, 628. See <a href="/practice/upham-house">the Upham house</a>.</figcaption></figure>
+
 ### What does a good sequence feel like from the inside?
 
 He prints twenty-four steps for a traditional Japanese tea house and asks for them to be heard, not read. They begin with a secluded garden, long before the building:
@@ -71,6 +81,8 @@ He prints twenty-four steps for a traditional Japanese tea house and asks for th
 > 4. GARDEN PATH. There is a slightly meandering path running through the outer garden, past the low barrier, and through the inner garden to the tea house.
 >
 > — *The Process of Creating Life*, ch. 11, "The Sequence of Unfolding", p. 303
+
+<figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-tea-house-veranda.jpg" alt="Stepping stones leading past a twisted tree-trunk column to the veranda of a Japanese house." loading="lazy" /><figcaption>Stepping stones and veranda at what Alexander calls “a famous tea house”. <em>The Process of Creating Life</em>, ch. 17, p. 488.</figcaption></figure>
 
 The picture forms easily, he says, because no step fights what came before it.
 
@@ -119,6 +131,8 @@ A written sequence is never the whole story, though.
 ## Where there is debate
 
 *Our note, not Alexander's.* Does a fixed sequence take away a designer's freedom? Alexander reports that the architect Dan Solomon, his partner on a zoning ordinance for Pasadena, thought so: he felt the generative sequence was “an offense against architects”, told the planning commission, and the idea was dropped. Alexander answers that sequences are “the *origin* of real freedom in the creative process — if that freedom is aimed at creating living structure” (p. 322, notes). His numbers are also open to question. That the garden should come before the house “90% of the time” is a judgment from experience; the chapter reports no counts behind it.
+
+<figure class="excerpt-figure"><img src="/assets/figures/nature-of-order-2/sequences-pasadena-four-plans.jpg" alt="Four street plans, each with a differently shaped apartment building and garden." loading="lazy" /><figcaption>One sequence, four different buildings: “Four more apartment building plans generated by the sequence, for different conditions.” <em>The Process of Creating Life</em>, ch. 11, p. 315.</figcaption></figure>
 
 ## See also
 
