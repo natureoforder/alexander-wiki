@@ -39,6 +39,10 @@ Why do two places that serve the same purpose feel so different? And if we can r
 - [Structure-preserving transformations](structure-preserving-transformations.md) change a place while strengthening what is already there.
 - [Deep feeling](deep-feeling.md) can guide a choice before it can be settled on a drawing.
 
+## What it is all for
+
+- <span class="concept-core" role="img" aria-label="Core concept" title="Core concept"></span> [Belonging](belonging.md) is the sense that the world is ours and we have a right to be in it.
+
 ## Making the work possible
 
 - [On-site design decisions](../notes/on-site-design-decisions.md) asks who can act when a builder discovers a better arrangement after the drawings have been agreed. [Original question about contractors](https://github.com/natureoforder/nature-of-order/issues/1)

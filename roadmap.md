@@ -68,7 +68,7 @@ showToc: false
 <div class="ar-act" id="act-iv"><div class="ar-act__num ar-sc">Act IV</div><h2 class="ar-act__title">Who makes it, so that people belong there?</h2><p class="ar-act__sub">A living world needs millions of people making it, not a few designers. <em>A Vision of a Living World</em> shows what that looks like; <em>The Process of Creating Life</em> says what stands in the way.</p><hr class="ar-act__rule" /></div>
 <div class="ar-spine">
 <div class="ar-stop" id="stop-11">
-<div class="ar-node ar-node--star is-coming"><div class="ar-num">11</div><div class="ar-node__head"><span class="ar-node__title">Belonging</span>&nbsp;<img src="/assets/nature-of-order-mark.png" class="ar-mark" alt="on the short route" /> <span class="ar-coming">(coming)</span></div><p class="ar-node__body">What it is all for: the sense that the world is ours and we have a right to be in it.</p></div>
+<div class="ar-node ar-node--star"><div class="ar-num">11</div><div class="ar-node__head"><a href="/concepts/belonging" class="ar-node__title">Belonging</a>&nbsp;<img src="/assets/nature-of-order-mark.png" class="ar-mark" alt="on the short route" /></div><p class="ar-node__body">What it is all for: the sense that the world is ours and we have a right to be in it.</p></div>
 </div>
 <div class="ar-stop" id="stop-12">
 <div class="ar-node is-coming"><div class="ar-num">12</div><div class="ar-node__head"><span class="ar-node__title">People shaping their own places</span> <span class="ar-coming">(coming)</span></div><p class="ar-node__body">The people who will use a place lay it out themselves, on the ground, with a language they share.</p></div>
