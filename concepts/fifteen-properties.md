@@ -1,9 +1,12 @@
 ---
 title: The fifteen properties
 description: A guide to the fifteen ways Alexander describes centers strengthening one another, with examples and printed page references.
+image: /assets/figures/nature-of-order-1/overview-page-fifteen-properties.jpg
 ---
 
 # The fifteen properties
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/overview-page-fifteen-properties.jpg" alt="Book page with small hand sketches of the first five of the fifteen properties." /><figcaption>Alexander’s sketches of how the properties help centers come to life. <em>The Phenomenon of Life</em>, p. 239.</figcaption></figure>
 
 Look at a doorway with a deep reveal. Its sides give the opening a clear shape. The opening gives the wall a focus. A step spanning the reveal makes a small place where someone can sit. In a few square feet, several parts of a building have become more distinct and more useful through their relation to one another.
 

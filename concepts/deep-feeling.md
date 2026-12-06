@@ -1,9 +1,12 @@
 ---
 title: Deep feeling
 description: How a teacher’s wish for a quiet moment between classes helped a school name the place it wanted.
+image: /assets/figures/nature-of-order-2/overview-eight-doors-feeling.jpg
 ---
 
 # Deep feeling
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-2/overview-eight-doors-feeling.jpg" alt="Eight small sketches of doors, each labelled with how much feeling it has." /><figcaption>Eight doors, ranked by feeling, from “virtually no feeling at all” to “perhaps the most feeling of all”. <em>The Process of Creating Life</em>, ch. 14, p. 377.</figcaption></figure>
 
 During the planning of the Eishin school in Japan, a teacher found it difficult to say what kind of campus he wanted. Pressed to imagine a moment in his own day, he described going to a place with water between classes. Other members of the school recognized something of their own wishes in his answer. A waterside place entered the written pattern language while its shape and position were still open.[^1]
 

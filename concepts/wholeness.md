@@ -1,9 +1,12 @@
 ---
 title: Wholeness
 description: What the stone terrace, kitchen and roses tell us about the life of a Sussex garden.
+image: /assets/figures/nature-of-order-1/overview-dot-wholeness-diagram.jpg
 ---
 
 # Wholeness
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/overview-dot-wholeness-diagram.jpg" alt="A dot on a sheet, and Alexander’s sketch of the centers it creates." /><figcaption>Even one dot on a sheet of paper makes a whole of some twenty centers. <em>The Phenomenon of Life</em>, p. 82.</figcaption></figure>
 
 At his family’s house in West Sussex, Alexander describes the short trip from the kitchen, over the flagstones, to cut roses. The terrace was also where the family sat. Its position at the kitchen door, with the lawn and flower beds in reach, gave it a part in the day that its size and material alone would tell you little about.[^1]
 

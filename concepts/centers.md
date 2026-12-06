@@ -5,10 +5,12 @@ slug: centers
 aliases: [center, field of centers, theory of centers, helping between centers]
 status: draft
 works: [nature-of-order-1]
-image: /assets/figures/nature-of-order-1/centers-palumbo-bay-chamfers.jpg
+image: /assets/figures/nature-of-order-1/centers-anatolian-carpet.jpg
 ---
 
 # Centers
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/centers-anatolian-carpet.jpg" alt="A section of a fifteenth-century Anatolian carpet: a border of interlocking pale figures on red below a field of octagons and hooked shapes in orange, blue and cream." /><figcaption>A fifteenth-century Anatolian carpet, “the so-called Ghirlandaio design”: centers within centers. <em>The Phenomenon of Life</em>, p. 120.</figcaption></figure>
 
 ## Alexander's view
 
@@ -100,9 +102,7 @@ His first worked example is the terrace of the Hotel Palumbo at Ravello: thirtee
 
 ### Each center is a field of centers
 
-![A section of a fifteenth-century Anatolian carpet: a border of interlocking pale figures on red below a field of octagons and hooked shapes in orange, blue and cream.](../assets/figures/nature-of-order-1/centers-anatolian-carpet.jpg)
-
-*"15th-century Anatolian carpet with a complex and beautiful border: the so-called Ghirlandaio design." Alexander's caption, p. 120. In the book he then draws out one ornament from the border as a field of smaller centers (p. 121).*
+*The carpet at the head of this page: "15th-century Anatolian carpet with a complex and beautiful border: the so-called Ghirlandaio design." Alexander's caption, p. 120. In the book he then draws out one ornament from the border as a field of smaller centers (p. 121).*
 
 > We may summarize the action of this field by means of a definition which is explicitly recursive: *Each center is a field of other centers.* By this definition, each of these other centers must then also be a field of centers. Thus a center is a field of centers, and within that field each center is a field of yet other centers. There are no ultimate elementary components of the field, except the centers themselves.
 >

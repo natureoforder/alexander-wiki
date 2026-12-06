@@ -1,9 +1,12 @@
 ---
 title: The mirror of the self
 description: Alexander’s paired comparison for asking how much life we perceive in an object or a place.
+image: /assets/figures/nature-of-order-1/overview-two-vases-picture-of-self.jpg
 ---
 
 # The mirror of the self
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/overview-two-vases-picture-of-self.jpg" alt="A Turkish vase with animals beside a Japanese jar with flowers." /><figcaption>Which is more like a picture of your own self? Alexander chooses the Turkish vase on the left. <em>The Phenomenon of Life</em>, ch. 8, p. 323.</figcaption></figure>
 
 On a café table sit an old-fashioned glass salt shaker and a bottle of ketchup. Alexander asks a peculiar question. If you had to take one of the two as a portrait of yourself, which would you choose? Consider the parts of yourself you usually keep out of a portrait, too. After readers have made their choice, he discusses how differently they might have answered a question about which object they found fashionable or familiar.[^1]
 

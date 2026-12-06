@@ -1,8 +1,11 @@
 ---
 title: Boundaries
+image: /assets/figures/nature-of-order-1/overview-norwegian-storehouse.jpg
 ---
 
 # Boundaries
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/overview-norwegian-storehouse.jpg" alt="A red traditional Norwegian storehouse on stilts." /><figcaption>A Norwegian storehouse, “made of nearly nothing but boundaries”. <em>The Phenomenon of Life</em>, p. 158.</figcaption></figure>
 
 A boundary can have enough depth to become a place in its own right. A porch, for instance, gives a house an edge where someone can sit in shelter and still talk to a neighbor outside. Both the room behind it and the street in front acquire a more definite shape.[^1]
 

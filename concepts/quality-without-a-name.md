@@ -10,6 +10,8 @@ image: /assets/figures/timeless-way-of-building/quality-without-a-name-windblown
 
 # Life (the quality without a name)
 
+<figure class="lead-figure"><img src="/assets/figures/timeless-way-of-building/quality-without-a-name-windblown-trees.jpg" alt="Two wind-bent trees on a grassy slope above open farmland." /><figcaption>One of the uncaptioned photographs that open the chapter. <em>The Timeless Way of Building</em>, p. 20.</figcaption></figure>
+
 ## Alexander's view
 
 All of Alexander's work starts from one observation: some places, buildings and things have a quality that others lack, and we can feel the difference. In *The Timeless Way of Building* (1979) he calls it "the quality without a name". He claims it is objective and precise, the root criterion of life and spirit, and that the difference between a good building and a bad one is as real as the difference between health and sickness. He offers a working definition, freedom from inner contradictions, and then tries seven words for it: alive, whole, comfortable, free, exact, egoless, eternal. Each catches part of it and each misleads, so he leaves it unnamed.
@@ -27,10 +29,6 @@ From [*The Timeless Way of Building*](../works/1979-the-timeless-way-of-building
 > *There is a central quality which is the root criterion of life and spirit in a man, a town, a building, or a wilderness. This quality is objective and precise, but it cannot be named.*
 >
 > — *The Timeless Way of Building*, ch. 2, "The quality without a name", p. 19
-
-![Two wind-bent trees on a grassy slope above open farmland.](../assets/figures/timeless-way-of-building/quality-without-a-name-windblown-trees.jpg)
-
-*One of the photographs that open the chapter, p. 20. The book gives these plates no captions.*
 
 > *The fact is that the difference between a good building and a bad building, between a good town and a bad town, is an objective matter. It is the difference between health and sickness, wholeness and dividedness, self-maintenance and self-destruction. ...*
 >

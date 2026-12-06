@@ -1,8 +1,11 @@
 ---
 title: Contrast
+image: /assets/figures/nature-of-order-1/overview-purple-emperor-butterfly.jpg
 ---
 
 # Contrast
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/overview-purple-emperor-butterfly.jpg" alt="A Purple Emperor butterfly, wings open." /><figcaption>Contrast in nature: a Purple Emperor butterfly. <em>The Phenomenon of Life</em>, p. 274.</figcaption></figure>
 
 A bright opening is easier to see from a shaded passage. The passage, in turn, takes its character from the light at its end. For Alexander, contrast matters when the difference between two centers helps both register more strongly.[^1]
 

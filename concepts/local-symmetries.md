@@ -1,8 +1,11 @@
 ---
 title: Local symmetries
+image: /assets/figures/nature-of-order-1/overview-dogwood-local-symmetries.jpg
 ---
 
 # Local symmetries
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/overview-dogwood-local-symmetries.jpg" alt="Dwarf dogwood flowers among leaves." /><figcaption>Local symmetries in nature: dwarf dogwood. <em>The Phenomenon of Life</em>, p. 269.</figcaption></figure>
 
 A street can bend with the land while individual windows, gates and bays each have a recognizable balance of their own. These local symmetries let the parts hold together while the larger arrangement responds to a different set of conditions.[^1]
 

@@ -1,9 +1,12 @@
 ---
 title: Structure-preserving transformations
 description: How a change can bring out a relationship that was already forming, from a mark on paper to St Mark’s Square.
+image: /assets/figures/nature-of-order-2/overview-st-marks-unfolding.jpg
 ---
 
 # Structure-preserving transformations
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-2/overview-st-marks-unfolding.jpg" alt="Four plans of Saint Mark’s Square, Venice, about 560, 900, 1160 and 1300 A.D." /><figcaption>Saint Mark’s Square, Venice, over about 900 years. <em>The Process of Creating Life</em>, ch. 9, p. 252.</figcaption></figure>
 
 Draw a circle. Before you add anything, you can already point to its middle. Put a small dark spot there. What was implicit in the outline is now visible in the ink. You have changed the figure quite substantially, yet someone looking at the result can see where the change came from. Alexander uses this drawing to introduce a **structure-preserving transformation**. Take an arrangement as it stands, find a center it already suggests, and give that center a stronger form.[^1]
 

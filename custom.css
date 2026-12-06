@@ -494,3 +494,8 @@ body {
 .wiki-ours p + p { margin-top: .6em; }
 .wiki-ours__label { display: block; margin-bottom: .45rem; font: 400 .66rem/1.3 var(--font-mono); text-transform: uppercase; letter-spacing: .07em; color: var(--wiki-muted); }
 .wiki-ours--note { margin: 1rem 0 1.2rem; padding: .55rem .9rem; font-size: .88em; }
+
+/* Lead figure: one picture under the title of a concept page (see skills/add-concept-page) */
+.page-body .rendered-mdx .lead-figure { margin: 0 0 2rem; text-align: center; }
+.page-body .rendered-mdx .lead-figure img { display: block; width: auto; max-width: 100%; max-height: min(72vh, 36rem); margin: 0 auto; }
+.page-body .rendered-mdx .lead-figure figcaption { margin-top: .55rem; font-size: .95rem; line-height: 1.4; color: var(--wiki-muted); }

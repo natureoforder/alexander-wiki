@@ -5,10 +5,12 @@ slug: levels-of-scale
 aliases: [levels of scale, hierarchy of scale, range of scales]
 status: draft
 works: [nature-of-order-1, nature-of-order-2]
-image: /assets/figures/nature-of-order-1/levels-of-scale-two-doors.jpg
+image: /assets/figures/nature-of-order-1/levels-of-scale-isfahan-porch.jpg
 ---
 
 # Levels of scale
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/levels-of-scale-isfahan-porch.jpg" alt="A shaded stone porch with slender columns, carved niches and openings onto a bright landscape, a figure sitting in the shadow." /><figcaption>“Magnificent levels of scale in a porch near Isfahan.” Alexander’s caption, <em>The Phenomenon of Life</em>, p. 150.</figcaption></figure>
 
 ## Alexander's view
 
@@ -94,9 +96,7 @@ His example is a concrete wall whose formwork bolts are a two-thousandth of the 
 >
 > — *The Phenomenon of Life*, ch. 5, "Fifteen Fundamental Properties", p. 149
 
-![A shaded stone porch with slender columns, carved niches and openings onto a bright landscape, a figure sitting in the shadow.](../assets/figures/nature-of-order-1/levels-of-scale-isfahan-porch.jpg)
-
-*"Magnificent levels of scale in a porch near Isfahan." Alexander's caption, p. 150.*
+*The porch he means is the picture at the head of this page, p. 150.*
 
 ### In rooms and towns
 

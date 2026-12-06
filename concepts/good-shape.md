@@ -1,8 +1,11 @@
 ---
 title: Good shape
+image: /assets/figures/nature-of-order-1/overview-tulip-tree-leaf.jpg
 ---
 
 # Good shape
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/overview-tulip-tree-leaf.jpg" alt="A tulip tree leaf." /><figcaption>Good shape in nature: a tulip tree leaf. <em>The Phenomenon of Life</em>, p. 264.</figcaption></figure>
 
 A shape can be easy to grasp as a whole while rewarding a closer look. Alexander follows its outline inward: the tip, shoulder, or opening that gives the whole its character can itself resolve into smaller, equally definite shapes.[^1]
 
