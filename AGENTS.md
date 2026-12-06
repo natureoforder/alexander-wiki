@@ -4,7 +4,7 @@ Keep each Markdown paragraph on one line. Write concept entries in original pros
 
 Before adding or editing a concept page, read `skills/add-concept-page/SKILL.md`: it sets the page shape and requires running `skills/add-concept-page/scripts/verify_quotes.py` and a scan check on every excerpt.
 
-Pictures are welcome, including screenshots of book pages. Open concept pages (and other pages where one fits) with one beautiful lead picture, portrait if possible, also set as `image:` frontmatter for the social card: see Lead image in `skills/add-concept-page/SKILL.md`. When a screenshot is mainly text (an epigraph, a passage, a contents page), also give the text in Markdown under it, checked against the source, so it can be read and searched.
+Pictures are welcome, including screenshots of book pages. Concept pages (and others where one fits) usually open with one lead picture, also set as `image:` frontmatter for the social card; the most appropriate picture matters far more than its shape. See Lead image in `skills/add-concept-page/SKILL.md`: patterns and weightings, not rules. When a screenshot is mainly text (an epigraph, a passage, a contents page), also give the text in Markdown under it, checked against the source, so it can be read and searched.
 
 Follow `docs/voice.md` for how we speak about Alexander and his collaborators.
 

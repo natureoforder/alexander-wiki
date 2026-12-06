@@ -48,7 +48,7 @@ image: /assets/figures/<book-slug>/<file>.jpg   # the lead figure; see Lead imag
 ---
 ```
 
-Under the `# Title`, before the first section: the lead figure (see Lead image).
+Under the `# Title`, before the first section: usually a lead figure (see Lead image).
 
 Sections, in order:
 
@@ -87,11 +87,21 @@ The crops are automatic and can split, omit or merge pictures: open the crop and
 
 ## Lead image
 
-Every concept page should open with one picture, straight under the `# Title`, and most can. Rufus's rules (6 Dec):
+Most concept pages can open with one picture, straight under the `# Title`. What follows are patterns, not rules: preferences with rough weights, to be balanced with judgment (Rufus, 6 Dec).
 
-- **Pick the most beautiful and straightforward figure, not the first one.** It should show the whole idea at a glance. A figure that argues a subpoint (a good/bad pair, a diagram of a detail, a step sequence) belongs in the body. Example: on Levels of scale the lead is the Isfahan porch, not the two doors, which make the point about levels that "don't really work".
-- **Prefer portrait or square.** Tall pictures sit well at the head of a narrow text column and fill the picture half of the social card. Avoid wide strips and side-by-side pairs as leads.
-- **Set it as `image:` in frontmatter too.** The site builds each page's social and search preview card (`og:image`) from `image:`, cropping it to the left half of a 1200x630 card, so a portrait or square picture with its subject centred works best. Pages with no `image:` get a text-only card.
+**Choosing the picture.** Weigh the candidates roughly like this:
+
+| Weight | Preference |
+|---|---|
+| ~5 | **The most appropriate picture**: it shows the whole idea at a glance and is beautiful. This matters far more than anything else. |
+| ~2 | **Fit and framing**: size, orientation, crop. Portrait or square sits a little better at the head of the column and in the social card, but a better picture in landscape beats a weaker portrait. |
+| — | **Avoid as leads where possible**: figures that argue a subpoint (a good/bad pair, a detail diagram, a step sequence). They usually work better in the body. |
+
+Example: on Levels of scale the lead is the Isfahan porch, "Magnificent levels of scale", not the two doors, which make a narrower point about levels that "don't really work".
+
+**Patterns for using it:**
+
+- **Set it as `image:` in frontmatter too.** The site builds each page's social and search preview card (`og:image`) from `image:`, cropping it to the left half of a 1200x630 card. Pages with no `image:` get a text-only card.
 - **Markup:** a raw figure, so the height cap in `custom.css` applies:
 
   ```html
@@ -99,11 +109,11 @@ Every concept page should open with one picture, straight under the `# Title`, a
   ```
 
   Caption as for any figure: his caption in quotation marks, labelled, or our description, then book and printed page. Use curly quotes and `<em>` (Markdown does not render inside the figure).
-- **Don't show it twice.** If the lead figure is also in the body, remove it there and leave a one-line pointer where a quote refers to it ("The porch he means is the picture at the head of this page, p. 150.").
-- **Where to look first:** figures already vetted for the site (`assets/figures/`, especially the `overview-*` set used on `nature-of-order.md`), then the book's plates and figures (see Figures). A new figure needs the same re-crop and caption check as any other.
-- **No good figure yet?** Leave the page without one rather than force a weak or off-topic picture; Beads tracks the gaps.
+- **Usually show it once.** If the lead is also in the body, remove it there and leave a one-line pointer where a quote refers to it ("The porch he means is the picture at the head of this page, p. 150.").
+- **Where to look:** figures already vetted for the site (`assets/figures/`, especially the `overview-*` set used on `nature-of-order.md`), then the book's plates and figures (see Figures). A new figure gets the same re-crop and caption check as any other.
+- **No good picture yet?** Better no lead than a weak or off-topic one.
 
-The same rules suit other pages with a natural picture (works, patterns, guides): one beautiful lead under the title, portrait if possible, and `image:` set for the card.
+The same patterns suit other pages with a natural picture (works, patterns, guides).
 
 ## Verifying quotes (mandatory, every time)
 

@@ -1,8 +1,11 @@
 ---
 title: Echoes
+image: /assets/figures/nature-of-order-1/echoes-thyangboche-monastery.jpg
 ---
 
 # Echoes
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/echoes-thyangboche-monastery.jpg" alt="A red monastery building and stone houses with snow on their low square roofs, mountains and cloud behind." /><figcaption>“Thyangboche Monastery, Mount Everest.” Alexander’s caption, <em>The Phenomenon of Life</em>, p. 219. In the text he notes that all its parts are “heavily square with a line and a shallow angle”.</figcaption></figure>
 
 A roof, a porch opening, and a gate can share a family resemblance even when they differ in size and serve different purposes. Alexander calls these recurrences echoes. An angle, a curve, or a proportion appears again, and the later encounter changes how you see the first.[^1]
 

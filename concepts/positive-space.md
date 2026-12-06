@@ -1,9 +1,12 @@
 ---
 title: Positive space
 description: How to see the shape of a square, a street or the air beside a bowl.
+image: /assets/figures/nature-of-order-1/positive-space-kizaemon-tea-bowl.jpg
 ---
 
 # Positive space
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/positive-space-kizaemon-tea-bowl.jpg" alt="A plain, wide stoneware tea bowl on a small foot, photographed against a pale ground." /><figcaption>“The Kizaemon tea-bowl. Spaces inside and outside the bowl are all positive.” Alexander’s caption, <em>The Phenomenon of Life</em>, p. 174.</figcaption></figure>
 
 Trace the outside of a bowl with your eye, from its rim down to the table. Then attend to the wedge of air beside it. The same curve gives shape to the bowl on one side and the air on the other. In *The Phenomenon of Life* Alexander makes this observation about the Kizaemon tea bowl. He even draws the space beside the vessel so the reader can see it as a figure in its own right.[^1]
 

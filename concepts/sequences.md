@@ -1,9 +1,12 @@
 ---
 title: Sequences
 description: Why the courtyards came before the dining hall at the Julian Street Inn.
+image: /assets/figures/nature-of-order-2/overview-julian-street-inn-courtyard.jpg
 ---
 
 # Sequences
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-2/overview-julian-street-inn-courtyard.jpg" alt="A courtyard with a timber arcade and climbing plants." /><figcaption>The main courtyard of the Julian Street Inn, San Jose. <em>The Process of Creating Life</em>, ch. 10, p. 286.</figcaption></figure>
 
 At the Julian Street Inn, the designers settled the positions of two courtyards before they placed the dining hall. The courtyards gave them something to work with. They could now ask where the hall would serve both outdoor spaces and what shape it could take there. In Alexander’s account, reversing those decisions would have made it harder to give the courtyards useful shapes.[^1]
 

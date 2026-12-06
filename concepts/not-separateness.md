@@ -1,8 +1,11 @@
 ---
 title: Not-separateness
+image: /assets/figures/nature-of-order-1/overview-wild-goose-tower.jpg
 ---
 
 # Not-separateness
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/overview-wild-goose-tower.jpg" alt="The Great Wild Goose Pagoda in China, a stepped brick tower, seen past trees and a low wall." /><figcaption>“Not-separateness: the Tower of the Wild Goose.” Alexander’s caption, <em>The Phenomenon of Life</em>, p. 230.</figcaption></figure>
 
 A garden gate can be unmistakably itself and still seem to belong to its lane. Its scale, the way the hedge meets its posts, and the approach worn into the ground all carry relationships across its edge. Alexander uses not-separateness for this felt continuity between a thing and its world.[^1]
 

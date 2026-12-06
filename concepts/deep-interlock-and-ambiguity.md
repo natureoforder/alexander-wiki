@@ -1,8 +1,11 @@
 ---
 title: Deep interlock and ambiguity
+image: /assets/figures/nature-of-order-1/deep-interlock-inca-stonework.jpg
 ---
 
 # Deep interlock and ambiguity
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/deep-interlock-inca-stonework.jpg" alt="An Inca wall: one large many-sided stone with smaller stones fitted tightly into its notches and corners." /><figcaption>“Profound interlock in Inca stonework.” Alexander’s caption, <em>The Phenomenon of Life</em>, p. 196.</figcaption></figure>
 
 Some edges bring two places so thoroughly into one another that either place helps explain the shape of the other. A covered market stall opening onto a square is an everyday example: the strip under the awning can belong both to the stall and to the public gathering place.[^1]
 

@@ -1,8 +1,11 @@
 ---
 title: Alternating repetition
+image: /assets/figures/nature-of-order-1/alternating-repetition-chintamani-velvet.jpg
 ---
 
 # Alternating repetition
+
+<figure class="lead-figure"><img src="/assets/figures/nature-of-order-1/alternating-repetition-chintamani-velvet.jpg" alt="Red velvet patterned with rows of three pale circles alternating with pairs of pale wavy stripes." /><figcaption>“The ‘chintamani’ design in a 15th-century Turkish velvet: a waving alternation of color creates a passionate life in the space.” Alexander’s caption, <em>The Phenomenon of Life</em>, p. 165.</figcaption></figure>
 
 An arcade repeats two things: the columns and the openings between them. Walk along it and watch one come forward, then the other. The openings have their own proportions, light and uses. Alexander calls attention to the way two series of centers can sustain each other.[^1]
 

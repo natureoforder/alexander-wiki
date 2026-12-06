@@ -1,9 +1,12 @@
 ---
 title: Patterns
 description: How ten patterns helped one builder find the shape of a porch.
+image: /assets/patterns/window-place.jpg
 ---
 
 # Patterns
+
+<figure class="lead-figure"><img src="/assets/patterns/window-place.jpg" alt="Two benches face one another in a deep recess, with a window between them." /><figcaption>The opening photograph of <a href="../patterns/window-place">Window Place</a>, <em>A Pattern Language</em>, p. 833.</figcaption></figure>
 
 One corner of the porch had to go. Its builder had laid out a platform for sitting in the sun, but people already walked across that corner on their way to the front door. He trimmed the platform to give the path its turn. The idea that helped him see what to do was *Paths and Goals*, a pattern usually applied to routes through a neighborhood.[^1]
 
