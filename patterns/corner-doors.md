@@ -26,5 +26,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/waist-high-shelf">201. WAIST-HIGH SHELF</a></p>
 <p><a class="pl-ref" href="/patterns/built-in-seats">202. BUILT-IN SEATS</a></p>
 <p><a class="pl-ref" href="/patterns/child-caves">203. CHILD CAVES</a></p>
-<p><a class="pl-ref" href="/patterns/secret-place">204. SECRET PLACE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/secret-place">204. SECRET PLACE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/staircase-volume">← 195 Staircase Volume</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/thick-walls">197 Thick Walls →</a></p></article></div>
 </div>

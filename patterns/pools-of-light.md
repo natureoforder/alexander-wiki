@@ -23,5 +23,5 @@ layout: plain
 <figure class="pl-figure"><img src="/assets/patterns/apl/page1162a.jpg" width="350" height="136" alt="Illustration for Pools Of Light" loading="lazy" /></figure><p>pools of light</p>
 <p class="pl-pagebreak"><span class="pl-page" title="Page 1163 of the 1977 edition">1163</span></p>
 <p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>Color the lampshades and the hangings near the lights to make the light which bounces off them warm in color—<a class="pl-ref" href="/patterns/warm-colors">WARM COLORS (250)</a>….</p></article></div>
+<p>Color the lampshades and the hangings near the lights to make the light which bounces off them warm in color—<a class="pl-ref" href="/patterns/warm-colors">WARM COLORS (250)</a>….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/different-chairs">← 251 Different Chairs</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/things-from-your-life">253 Things From Your Life →</a></p></article></div>
 </div>

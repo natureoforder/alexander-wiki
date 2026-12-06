@@ -25,5 +25,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/house-for-a-small-family">76. HOUSE FOR A SMALL FAMILY</a></p>
 <p><a class="pl-ref" href="/patterns/house-for-a-couple">77. HOUSE FOR A COUPLE</a></p>
 <p><a class="pl-ref" href="/patterns/house-for-one-person">78. HOUSE FOR ONE PERSON</a></p>
-<p><a class="pl-ref" href="/patterns/your-own-home">79. YOUR OWN HOME</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/your-own-home">79. YOUR OWN HOME</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/adventure-playground">← 73 Adventure Playground</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/the-family">75 The Family →</a></p></article></div>
 </div>

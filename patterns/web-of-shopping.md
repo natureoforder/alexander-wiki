@@ -48,9 +48,9 @@ layout: plain
 <td style="text-align: left;">Distance Apart (Miles)</td>
 </tr>
 <tr>
-<td>[<a class="pl-ref" href="/patterns/magic-of-the-city">MAGIC OF THE CITY (10)</a>](010-</td>
-<td style="text-align: left;">magic-of-the-</td>
-<td style="text-align: left;">city.md) 300,000 10*</td>
+<td><a class="pl-ref" href="/patterns/magic-of-the-city">MAGIC OF THE CITY (10)</a></td>
+<td style="text-align: left;">300,000</td>
+<td style="text-align: left;">10*</td>
 </tr>
 <tr>
 <td><a class="pl-ref" href="/patterns/promenade">PROMENADES (31)</a></td>
@@ -74,5 +74,5 @@ layout: plain
 </tr>
 </tbody>
 </table>
-<p>* These distances are calculated for an overall population density of <em>5000</em> per square mile. For a population density of <strong>D</strong> persons/ square mile, divide the distances by <img src="/assets/patterns/apl/d5000.jpg" width="64" height="20" alt="Illustration for Web Of Shopping" loading="lazy" /> …</p></article></div>
+<p>* These distances are calculated for an overall population density of <em>5000</em> per square mile. For a population density of <strong>D</strong> persons/ square mile, divide the distances by <img src="/assets/patterns/apl/d5000.jpg" width="64" height="20" alt="Illustration for Web Of Shopping" loading="lazy" /> …</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/network-of-learning">← 18 Network Of Learning</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/mini-buses">20 Mini-Buses →</a></p></article></div>
 </div>

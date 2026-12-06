@@ -16,5 +16,5 @@ layout: plain
 <p>Therefore:</p>
 <p><strong>Put in fully glazed fixed windows between rooms which <span class="pl-page" title="Page 899 of the 1977 edition">899</span>tend to be dead because they have too little action in them or where inside rooms are unusually dark.</strong></p>
 <figure class="pl-figure"><img src="/assets/patterns/apl/page899.jpg" width="304" height="131" alt="Illustration for Interior Windows" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>Make the windows the same as any other windows, with small panes of glass—<a class="pl-ref" href="/patterns/small-panes">SMALL PANES (239)</a>. In some case it may be right to build interior windows in the doors—solid doors with glass (237)….</p></article></div>
+<p>Make the windows the same as any other windows, with small panes of glass—<a class="pl-ref" href="/patterns/small-panes">SMALL PANES (239)</a>. In some case it may be right to build interior windows in the doors—solid doors with glass (237)….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/half-open-wall">← 193 Half-Open Wall</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/staircase-volume">195 Staircase Volume →</a></p></article></div>
 </div>

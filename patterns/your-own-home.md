@@ -28,5 +28,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/master-and-apprentices">83. MASTER AND APPRENTICES</a></p>
 <p><a class="pl-ref" href="/patterns/teen-age-society">84. TEENAGE SOCIETY</a></p>
 <p><a class="pl-ref" href="/patterns/shopfront-schools">85. SHOPFRONT SCHOOLS</a></p>
-<p><a class="pl-ref" href="/patterns/childrens-home">86. children’s HOME</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/childrens-home">86. children’s HOME</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/house-for-one-person">← 78 House For One Person</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/self-governing-workshops-and-offices">80 Self-Governing Workshops And Offices →</a></p></article></div>
 </div>

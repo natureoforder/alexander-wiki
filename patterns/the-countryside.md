@@ -33,5 +33,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/mosaic-of-subcultures">8. MOSAIC OF SUBCULTURES</a></p>
 <p><a class="pl-ref" href="/patterns/scattered-work">9. SCATTERED WORK</a></p>
 <p><a class="pl-ref" href="/patterns/magic-of-the-city">10. MAGIC OF THE CITY</a></p>
-<p><a class="pl-ref" href="/patterns/local-transport-areas">11. LOCAL TRANSPORT AREAS</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/local-transport-areas">11. LOCAL TRANSPORT AREAS</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/country-towns">← 6 Country Towns</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/mosaic-of-subcultures">8 Mosaic Of Subcultures →</a></p></article></div>
 </div>

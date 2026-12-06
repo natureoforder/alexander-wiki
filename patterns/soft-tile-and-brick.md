@@ -46,5 +46,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/warm-colors">250. WARM COLORS</a></p>
 <p><a class="pl-ref" href="/patterns/different-chairs">251. DIFFERENT CHAIRS</a></p>
 <p><a class="pl-ref" href="/patterns/pools-of-light">252. POOLS OF LIGHT</a></p>
-<p><a class="pl-ref" href="/patterns/things-from-your-life">253. THINGS FROM YOUR LIFE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/things-from-your-life">253. THINGS FROM YOUR LIFE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/paving-with-cracks-between-the-stones">← 247 Paving With Cracks Between The Stones</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/ornament">249 Ornament →</a></p></article></div>
 </div>

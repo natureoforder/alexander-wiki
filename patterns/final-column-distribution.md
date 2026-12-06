@@ -50,5 +50,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/perimeter-beams">217. PERIMETER BEAMS</a></p>
 <p>218.    WALL MEMBRANES</p>
 <p><a class="pl-ref" href="/patterns/floor-ceiling-vaults">219. FLOOR-CEILING VAULTS</a></p>
-<p><a class="pl-ref" href="/patterns/roof-vaults">220. ROOF VAULTS</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/roof-vaults">220. ROOF VAULTS</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/columns-at-the-corners">← 212 Columns At The Corners</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/root-foundations">214 Root Foundations →</a></p></article></div>
 </div>

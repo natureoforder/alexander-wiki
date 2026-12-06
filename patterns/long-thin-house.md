@@ -34,5 +34,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/courtyards-which-live">115. COURTYARDS WHICH LIVE</a></p>
 <p><a class="pl-ref" href="/patterns/cascade-of-roofs">116. CASCADE OF ROOFS</a></p>
 <p><a class="pl-ref" href="/patterns/sheltering-roof">117. SHELTERING ROOF</a></p>
-<p><a class="pl-ref" href="/patterns/roof-garden">118. ROOF GARDEN</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/roof-garden">118. ROOF GARDEN</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/connected-buildings">← 108 Connected Buildings</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/main-entrance">110 Main Entrance →</a></p></article></div>
 </div>

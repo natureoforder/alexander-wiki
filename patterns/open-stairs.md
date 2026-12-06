@@ -38,5 +38,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/opening-to-the-street">165. OPENING TO THE STREET</a></p>
 <p><a class="pl-ref" href="/patterns/gallery-surround">166. GALLERY SURROUND</a></p>
 <p><a class="pl-ref" href="/patterns/six-foot-balcony">167. SIX-FOOT BALCONY</a></p>
-<p><a class="pl-ref" href="/patterns/connection-to-the-earth">168. CONNECTION TO THE EARTH</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/connection-to-the-earth">168. CONNECTION TO THE EARTH</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/home-workshop">← 157 Home Workshop</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/light-on-two-sides-of-every-room">159 Light On Two Sides Of Every Room →</a></p></article></div>
 </div>

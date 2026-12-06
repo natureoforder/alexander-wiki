@@ -30,5 +30,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/still-water">71. STILLWATER</a></p>
 <p><a class="pl-ref" href="/patterns/local-sports">72. LOCAL SPORTS</a></p>
 <p><a class="pl-ref" href="/patterns/adventure-playground">73. ADVENTURE PLAYGROUND</a></p>
-<p><a class="pl-ref" href="/patterns/animals">74. ANIMALS</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/animals">74. ANIMALS</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/birth-places">← 65 Birth Places</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/common-land">67 Common Land →</a></p></article></div>
 </div>

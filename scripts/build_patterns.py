@@ -365,7 +365,7 @@ def write_pattern(p: dict, body: str, opening: str | None, desc: str, pats, titl
               f'Text and illustrations from the <a href="https://github.com/natureoforder/sources">Nature of Order sources</a> reading edition, transcribed from the 1977 printing; '
               f'report errors on <a href="https://github.com/natureoforder/alexander-wiki/issues">GitHub</a>.</p>{neighbours(num, pats, titles)}</div>')
     conn = connections(num, out, inc, pats, titles)
-    text = f'<article class="pattern-text" aria-label="The text of {html.escape(title)}">{body}</article>'
+    text = f'<article class="pattern-text" aria-label="The text of {html.escape(title)}">{body}{neighbours(num, pats, titles).replace('class="pattern-nav"', 'class="pattern-nav pattern-nav-end"', 1)}</article>'
     path = OUT / f"{slug}.md"
     first_fig = re.search(r'<img src="%s([^"]+)"' % re.escape(IMG_URL), body)
     image = social_image(slug, opening or (first_fig and first_fig.group(1)))

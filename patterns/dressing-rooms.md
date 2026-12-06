@@ -26,5 +26,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/half-open-wall">193. HALF-OPEN WALL</a></p>
 <p><a class="pl-ref" href="/patterns/interior-windows">194. INTERIOR WINDOWS</a></p>
 <p><a class="pl-ref" href="/patterns/staircase-volume">195. STAIRCASE VOLUME</a></p>
-<p><a class="pl-ref" href="/patterns/corner-doors">196. CORNER DOORS</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/corner-doors">196. CORNER DOORS</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/bed-alcove">← 188 Bed Alcove</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/ceiling-height-variety">190 Ceiling Height Variety →</a></p></article></div>
 </div>

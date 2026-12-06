@@ -44,5 +44,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/community-of-7000">12. COMMUNITY OF 7000</a></p>
 <p><a class="pl-ref" href="/patterns/subculture-boundary">13. SUBCULTURE BOUNDARY</a></p>
 <p><a class="pl-ref" href="/patterns/identifiable-neighborhood">14. IDENTIFIABLE NEIGHBORHOOD</a></p>
-<p><a class="pl-ref" href="/patterns/neighborhood-boundary">15. NEIGHBORHOOD BOUNDARY</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/neighborhood-boundary">15. NEIGHBORHOOD BOUNDARY</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/magic-of-the-city">← 10 Magic Of The City</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/community-of-7000">12 Community Of 7000 →</a></p></article></div>
 </div>

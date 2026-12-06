@@ -32,5 +32,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/raised-flowers">245. RAISED FLOWERS</a></p>
 <p><a class="pl-ref" href="/patterns/climbing-plants">246. CLIMBING PLANTS</a></p>
 <p><a class="pl-ref" href="/patterns/paving-with-cracks-between-the-stones">247. PAVING WITH CRACKS BETWEEN THE STONES</a></p>
-<p><a class="pl-ref" href="/patterns/soft-tile-and-brick">248. SOFT TILE AND BRICK</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/soft-tile-and-brick">248. SOFT TILE AND BRICK</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/small-panes">← 239 Small Panes</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/seat-spots">241 Seat Spots →</a></p></article></div>
 </div>

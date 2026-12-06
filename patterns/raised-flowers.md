@@ -20,5 +20,5 @@ layout: plain
 <figure class="pl-figure"><img src="/assets/patterns/apl/page1134.jpg" width="472" height="557" alt="Illustration for Raised Flowers" loading="lazy" /><figcaption><em>Raised flowers</em>.</figcaption></figure>
 <p>Therefore:</p>
 <p><strong>Soften the edges of buildings, paths, and outdoor areas with flowers. Raise the flower beds so that people can touch the flowers, bend to smell them, and sit by them. And build the flower beds with solid edges, so that people can sit on them, among the flowers too.</strong></p>
-<figure class="pl-figure"><img src="/assets/patterns/apl/page1134a.jpg" width="971" height="331" alt="Illustration for Raised Flowers" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p></article></div>
+<figure class="pl-figure"><img src="/assets/patterns/apl/page1134a.jpg" width="971" height="331" alt="Illustration for Raised Flowers" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/canvas-roofs">← 244 Canvas Roofs</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/climbing-plants">246 Climbing Plants →</a></p></article></div>
 </div>

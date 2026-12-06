@@ -30,5 +30,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/duct-space">229. DUCT SPACE</a></p>
 <p><a class="pl-ref" href="/patterns/radiant-heat">230. RADIANT HEAT</a></p>
 <p><a class="pl-ref" href="/patterns/dormer-windows">231. DORMER WINDOWS</a></p>
-<p><a class="pl-ref" href="/patterns/roof-caps">232. ROOF CAPS</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/roof-caps">232. ROOF CAPS</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/low-doorway">← 224 Low Doorway</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/column-place">226 Column Place →</a></p></article></div>
 </div>

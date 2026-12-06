@@ -32,5 +32,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/greenhouse">175. GREENHOUSE</a></p>
 <p><a class="pl-ref" href="/patterns/garden-seat">176. GARDEN SEAT</a></p>
 <p><a class="pl-ref" href="/patterns/vegetable-garden">177. VEGETABLE GARDEN</a></p>
-<p><a class="pl-ref" href="/patterns/compost">178. COMPOST</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/compost">178. COMPOST</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/six-foot-balcony">← 167 Six-Foot Balcony</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/terraced-slope">169 Terraced Slope →</a></p></article></div>
 </div>

@@ -14,5 +14,5 @@ layout: plain
 <p>Therefore:</p>
 <p><strong>As often as possible build doors with glazing in them, so that the upper half at least, allows you to see through them. At the same time, build the doors solid enough, so <span class="pl-page" title="Page 1104 of the 1977 edition">1104</span>that they give acoustic isolation and make a comfortable “thunk” when they are closed.</strong></p>
 <figure class="pl-figure"><img src="/assets/patterns/apl/page1104.jpg" width="603" height="481" alt="Illustration for Solid Doors With Glass" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>Glaze the door with small panes of glass—<a class="pl-ref" href="/patterns/small-panes">SMALL PANES (239)</a>; and make the doors more solid, by building them like <a class="pl-ref" href="/patterns/wall-membrane">WALL MEMBRANES (218)</a>….</p></article></div>
+<p>Glaze the door with small panes of glass—<a class="pl-ref" href="/patterns/small-panes">SMALL PANES (239)</a>; and make the doors more solid, by building them like <a class="pl-ref" href="/patterns/wall-membrane">WALL MEMBRANES (218)</a>….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/windows-which-open-wide">← 236 Windows Which Open Wide</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/filtered-light">238 Filtered Light →</a></p></article></div>
 </div>

@@ -14,5 +14,5 @@ layout: plain
 <p>Therefore:</p>
 <p><strong>Build waist-high shelves around at least a part of the <span class="pl-page" title="Page 923 of the 1977 edition">923</span>main rooms where people live and work. Make them long, 9 to 15 inches deep, with shelves or cupboard underneath. Interrupt the shelf for seats, windows, and doors.</strong></p>
 <figure class="pl-figure"><img src="/assets/patterns/apl/page923.jpg" width="352" height="182" alt="Illustration for Waist-High Shelf" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>Build the shelf right into the structure of the building—THICKENING THE OUTER WALL (21l). It is a good place to put your personal treasures—<a class="pl-ref" href="/patterns/things-from-your-life">THINGS FROM YOUR LIFE (253)</a>….</p></article></div>
+<p>Build the shelf right into the structure of the building—THICKENING THE OUTER WALL (21l). It is a good place to put your personal treasures—<a class="pl-ref" href="/patterns/things-from-your-life">THINGS FROM YOUR LIFE (253)</a>….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/open-shelves">← 200 Open Shelves</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/built-in-seats">202 Built-In Seats →</a></p></article></div>
 </div>

@@ -38,5 +38,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/travelers-inn">91. TRAVELER’S INN</a></p>
 <p><a class="pl-ref" href="/patterns/bus-stop">92. BUS STOP</a></p>
 <p><a class="pl-ref" href="/patterns/food-stands">93. FOOD STANDS</a></p>
-<p><a class="pl-ref" href="/patterns/sleeping-in-public">94. SLEEPING IN PUBLIC</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/sleeping-in-public">94. SLEEPING IN PUBLIC</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/shopfront-schools">← 85 Shopfront Schools</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/individually-owned-shops">87 Individually Owned Shops →</a></p></article></div>
 </div>

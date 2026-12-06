@@ -22,5 +22,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/promenade">31. PROMENADE</a></p>
 <p><a class="pl-ref" href="/patterns/shopping-street">32. SHOPPING STREET</a></p>
 <p><a class="pl-ref" href="/patterns/night-life">33. NIGHT LIFE</a></p>
-<p><a class="pl-ref" href="/patterns/interchange">34. INTERCHANGE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/interchange">34. INTERCHANGE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/life-cycle">← 26 Life Cycle</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/eccentric-nucleus">28 Eccentric Nucleus →</a></p></article></div>
 </div>

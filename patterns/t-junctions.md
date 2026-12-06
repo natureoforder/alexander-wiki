@@ -18,5 +18,5 @@ layout: plain
 <p>Therefore:</p>
 <p><strong>Lay out the road system so that any two roads which meet at grade, meet in three-way T junctions as near 90 degrees as possible. Avoid four-way intersections and crossing movements.</strong></p>
 <figure class="pl-figure"><img src="/assets/patterns/apl/page265a.jpg" width="356" height="286" alt="Illustration for T Junctions" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>At busy junctions, where pedestrian paths converge, make a special raised crossing for pedestrians, something more than the usual crosswalk—road crossing (54)….</p></article></div>
+<p>At busy junctions, where pedestrian paths converge, make a special raised crossing for pedestrians, something more than the usual crosswalk—road crossing (54)….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/looped-local-roads">← 49 Looped Local Roads</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/green-streets">51 Green Streets →</a></p></article></div>
 </div>

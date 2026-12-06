@@ -30,5 +30,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/short-passages">132. SHORT PASSAGES</a></p>
 <p><a class="pl-ref" href="/patterns/staircase-as-a-stage">133. STAIRCASE AS A STAGE</a></p>
 <p><a class="pl-ref" href="/patterns/zen-view">134. ZEN VIEW</a></p>
-<p><a class="pl-ref" href="/patterns/tapestry-of-light-and-dark">135. TAPESTRY OF LIGHT AND DARK</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/tapestry-of-light-and-dark">135. TAPESTRY OF LIGHT AND DARK</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/stair-seats">← 125 Stair Seats</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/intimacy-gradient">127 Intimacy Gradient →</a></p></article></div>
 </div>

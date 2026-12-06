@@ -17,5 +17,5 @@ layout: plain
 <p>Therefore:</p>
 <p><strong>Make a quiet place in the garden—a private enclosure with a comfortable seat, thick planting, sun. Pick the place for the seat carefully; pick the place that will give you the most intense kind of solitude.</strong></p>
 <figure class="pl-figure"><img src="/assets/patterns/apl/page817.jpg" width="125" height="99" alt="Illustration for Garden Seat" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>Place the garden seat, like other outdoor seats, where it commands a view, is in the sun, is sheltered from the wind—seat spots (<em>241</em>); perhaps under bushes and trees where light is soft and dappled—<a class="pl-ref" href="/patterns/filtered-light">FILTERED LIGHT (238)</a>….</p></article></div>
+<p>Place the garden seat, like other outdoor seats, where it commands a view, is in the sun, is sheltered from the wind—seat spots (<em>241</em>); perhaps under bushes and trees where light is soft and dappled—<a class="pl-ref" href="/patterns/filtered-light">FILTERED LIGHT (238)</a>….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/greenhouse">← 175 Greenhouse</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/vegetable-garden">177 Vegetable Garden →</a></p></article></div>
 </div>

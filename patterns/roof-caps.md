@@ -30,5 +30,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/solid-doors-with-glass">237. SOLID DOORS WITH GLASS</a></p>
 <p><a class="pl-ref" href="/patterns/filtered-light">238. FILTERED LIGHT</a></p>
 <p><a class="pl-ref" href="/patterns/small-panes">239. SMALL PANES</a></p>
-<p><a class="pl-ref" href="/patterns/half-inch-trim">240. HALF-INCH TRIM</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/half-inch-trim">240. HALF-INCH TRIM</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/dormer-windows">← 231 Dormer Windows</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/floor-surface">233 Floor Surface →</a></p></article></div>
 </div>

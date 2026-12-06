@@ -41,5 +41,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/communal-sleeping">186. COMMUNAL SLEEPING</a></p>
 <p><a class="pl-ref" href="/patterns/marriage-bed">187. MARRIAGE BED</a></p>
 <p><a class="pl-ref" href="/patterns/bed-alcove">188. BED ALCOVE</a></p>
-<p>189.    DRESSING ROOM</p></article></div>
+<p>189.    DRESSING ROOM</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/vegetable-garden">← 177 Vegetable Garden</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/alcoves">179 Alcoves →</a></p></article></div>
 </div>

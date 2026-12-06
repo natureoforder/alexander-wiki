@@ -264,6 +264,7 @@ body {
 .pattern-links a:hover { text-decoration: underline; }
 .pl-num { display: inline-block; min-width: 2.1em; font: 400 .66rem var(--font-mono); color: var(--wiki-muted); }
 .pattern-nav { font: 400 .7rem/1.8 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; }
+.pattern-text .pattern-nav-end { margin: 2.5rem 0 0; padding-top: 1rem; border-top: 1px solid var(--wiki-rule); }
 .pattern-essay { max-width: 42rem; }
 .pattern-essay .pattern-title { margin: 0 0 .5rem; font: 400 clamp(1.4rem,1.9vw,1.7rem)/1.15 var(--font-body); letter-spacing: .1em; text-transform: uppercase; }
 @media (max-width: 52rem) {
@@ -502,3 +503,6 @@ body {
 .page-body .rendered-mdx .lead-figure { margin: 0 0 2rem; text-align: center; }
 .page-body .rendered-mdx .lead-figure img { display: block; width: auto; max-width: 100%; max-height: min(72vh, 36rem); margin: 0 auto; }
 .page-body .rendered-mdx .lead-figure figcaption { margin-top: .55rem; font-size: .95rem; line-height: 1.4; color: var(--wiki-muted); }
+
+/* Search matches: Flowershow's default is a dark fill under black text. */
+.search-modal-highlight { background-color: color-mix(in srgb, var(--wiki-yellow) 60%, transparent) !important; color: inherit; border-radius: 1px; }

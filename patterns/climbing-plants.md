@@ -18,5 +18,5 @@ layout: plain
 <figure class="pl-figure"><img src="/assets/patterns/apl/page1137.jpg" width="431" height="576" alt="Illustration for Climbing Plants" loading="lazy" /><figcaption><em>The contribution to the street</em></figcaption></figure>
 <p>Therefore:</p>
 <p><strong>On sunny walls, train climbing plants to grow up round the openings in the wall—the windows, doors, porches, arcades, and trellises.</strong></p>
-<figure class="pl-figure"><img src="/assets/patterns/apl/page1137a.jpg" width="745" height="470" alt="Illustration for Climbing Plants" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p></article></div>
+<figure class="pl-figure"><img src="/assets/patterns/apl/page1137a.jpg" width="745" height="470" alt="Illustration for Climbing Plants" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/raised-flowers">← 245 Raised Flowers</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/paving-with-cracks-between-the-stones">247 Paving With Cracks Between The Stones →</a></p></article></div>
 </div>

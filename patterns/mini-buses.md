@@ -30,5 +30,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/sacred-sites">24. SACRED SITES</a></p>
 <p><a class="pl-ref" href="/patterns/access-to-water">25. ACCESS TO WATER</a></p>
 <p><a class="pl-ref" href="/patterns/life-cycle">26. LIFE CYCLE</a></p>
-<p><a class="pl-ref" href="/patterns/men-and-women">27. MEN AND WOMEN</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/men-and-women">27. MEN AND WOMEN</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/web-of-shopping">← 19 Web Of Shopping</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/four-story-limit">21 Four-Story Limit →</a></p></article></div>
 </div>

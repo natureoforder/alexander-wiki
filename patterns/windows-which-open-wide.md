@@ -19,5 +19,5 @@ layout: plain
 <p>Therefore:</p>
 <p><strong>Decide which of the windows will be opening windows. Pick those which are easy to get to, and choose the ones which open onto flowers you want to smell, paths where yon might want to talk, and natural breezes. Then put in side-hung casements that open outward. Here and there, go all the way and build full French windows.</strong></p>
 <figure class="pl-figure"><img src="/assets/patterns/apl/page1102.jpg" width="778" height="396" alt="Illustration for Windows Which Open Wide" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>Complete the subframe of the casement with <a class="pl-ref" href="/patterns/small-panes">SMALL PANES (239)</a>….</p></article></div>
+<p>Complete the subframe of the casement with <a class="pl-ref" href="/patterns/small-panes">SMALL PANES (239)</a>….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/soft-inside-walls">← 235 Soft Inside Walls</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/solid-doors-with-glass">237 Solid Doors With Glass →</a></p></article></div>
 </div>

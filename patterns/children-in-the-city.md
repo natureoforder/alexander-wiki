@@ -29,5 +29,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/dancing-in-the-street">63. DANCING IN THE STREET</a></p>
 <p><a class="pl-ref" href="/patterns/pools-and-streams">64. POOLS AND STREAMS</a></p>
 <p><a class="pl-ref" href="/patterns/birth-places">65. BIRTH PLACES</a></p>
-<p><a class="pl-ref" href="/patterns/holy-ground">66. HOLY GROUND</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/holy-ground">66. HOLY GROUND</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/bike-paths-and-racks">← 56 Bike Paths And Racks</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/carnival">58 Carnival →</a></p></article></div>
 </div>

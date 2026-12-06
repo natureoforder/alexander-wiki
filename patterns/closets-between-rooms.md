@@ -16,5 +16,5 @@ layout: plain
 <p><span class="pl-page" title="Page 915 of the 1977 edition">915</span>Therefore</p>
 <p><strong>Mark all the rooms where you want closets. Then place the closets themselves on those interior walls which lie between two rooms and between rooms and passages where yon need acoustic insulation. Place them so as to create transition spaces for the doors into the rooms. On no account put closets on exterior walls. It wastes the opportunity for good acoustic insulation and cuts off precious light</strong></p>
 <figure class="pl-figure"><img src="/assets/patterns/apl/page915.jpg" width="344" height="257" alt="Illustration for Closets Between Rooms" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>Later, include the closets as part of the overall building structure <a class="pl-ref" href="/patterns/thick-walls">THICK WALLS (197)</a>….</p></article></div>
+<p>Later, include the closets as part of the overall building structure <a class="pl-ref" href="/patterns/thick-walls">THICK WALLS (197)</a>….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/thick-walls">← 197 Thick Walls</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/sunny-counter">199 Sunny Counter →</a></p></article></div>
 </div>

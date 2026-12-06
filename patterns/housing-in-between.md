@@ -25,5 +25,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/road-crossing">54. ROAD CROSSING</a></p>
 <p><a class="pl-ref" href="/patterns/raised-walk">55. RAISED WALK</a></p>
 <p><a class="pl-ref" href="/patterns/bike-paths-and-racks">56. BIKE PATHS AND RACKS</a></p>
-<p><a class="pl-ref" href="/patterns/children-in-the-city">57. CHILDREN IN THE CITY</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/children-in-the-city">57. CHILDREN IN THE CITY</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/health-center">← 47 Health Center</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/looped-local-roads">49 Looped Local Roads →</a></p></article></div>
 </div>

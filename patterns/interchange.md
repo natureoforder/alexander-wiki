@@ -33,5 +33,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/house-cluster">37. HOUSE CLUSTER</a></p>
 <p><a class="pl-ref" href="/patterns/row-houses">38. ROW HOUSES</a></p>
 <p><a class="pl-ref" href="/patterns/housing-hill">39. HOUSING HILL</a></p>
-<p><a class="pl-ref" href="/patterns/old-people-everywhere">40. OLD PEOPLE EVERYWHERE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/old-people-everywhere">40. OLD PEOPLE EVERYWHERE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/night-life">← 33 Night Life</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/household-mix">35 Household Mix →</a></p></article></div>
 </div>

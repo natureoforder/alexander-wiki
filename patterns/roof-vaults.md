@@ -55,5 +55,5 @@ layout: plain
 <p>222.    222 LOW SILL</p>
 <p>223.    223 DEEP REVEALS</p>
 <p>224.    224 LOW DOORWAY</p>
-<p>225.    225 FRAMES AS THICKENED EDGES</p></article></div>
+<p>225.    225 FRAMES AS THICKENED EDGES</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/floor-ceiling-vaults">← 219 Floor-Ceiling Vaults</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/natural-doors-and-windows">221 Natural Doors And Windows →</a></p></article></div>
 </div>

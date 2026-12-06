@@ -34,5 +34,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/agricultural-valleys">4. AGRICULTURAL VALLEYS</a></p>
 <p><a class="pl-ref" href="/patterns/lace-of-country-streets">5. LACE OF COUNTRY STREETS</a></p>
 <p><a class="pl-ref" href="/patterns/country-towns">6. COUNTRY TOWNS</a></p>
-<p><a class="pl-ref" href="/patterns/the-countryside">7. THE COUNTRYSIDE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/the-countryside">7. THE COUNTRYSIDE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns">All 253 patterns</a> · <a href="/patterns/the-distribution-of-towns">2 The Distribution Of Towns →</a></p></article></div>
 </div>

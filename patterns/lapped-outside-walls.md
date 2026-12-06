@@ -19,5 +19,5 @@ layout: plain
 <figure class="pl-figure"><img src="/assets/patterns/apl/page1095.jpg" width="541" height="369" alt="Illustration for Lapped Outside Walls" loading="lazy" /><figcaption><em>The interned structure of an imaginary lapped material</em>.</figcaption></figure>
 <p>Therefore:</p>
 <p><strong>Build up the exterior wall surface with materials that are lapped against the weather: either “internally lapped,” like exterior plaster, or more literally lapped, like shingles and boards and tiles. In either case, choose a material that is easy to repair in little patches, inexpensively, so that little by little, the wall can be maintained in good condition indefinitely.</strong></p>
-<figure class="pl-figure"><img src="/assets/patterns/apl/page1095a.jpg" width="745" height="325" alt="Illustration for Lapped Outside Walls" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p></article></div>
+<figure class="pl-figure"><img src="/assets/patterns/apl/page1095a.jpg" width="745" height="325" alt="Illustration for Lapped Outside Walls" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/floor-surface">← 233 Floor Surface</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/soft-inside-walls">235 Soft Inside Walls →</a></p></article></div>
 </div>

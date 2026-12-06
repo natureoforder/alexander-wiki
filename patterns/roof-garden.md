@@ -26,5 +26,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/pedestrian-density">123. PEDESTRIAN DENSITY</a></p>
 <p><a class="pl-ref" href="/patterns/activity-pockets">124. ACTIVITY POCKETS</a></p>
 <p><a class="pl-ref" href="/patterns/stair-seats">125. STAIR SEATS</a></p>
-<p><a class="pl-ref" href="/patterns/something-roughly-in-the-middle">126. SOMETHING ROUGHLY IN THE MIDDLE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/something-roughly-in-the-middle">126. SOMETHING ROUGHLY IN THE MIDDLE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/sheltering-roof">← 117 Sheltering Roof</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/arcades">119 Arcades →</a></p></article></div>
 </div>

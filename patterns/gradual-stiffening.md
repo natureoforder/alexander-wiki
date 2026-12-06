@@ -46,5 +46,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/floor-and-ceiling-layout">210. FLOOR AND CEILING LAYOUT</a></p>
 <p><a class="pl-ref" href="/patterns/thickening-the-outer-walls">211. THICKENING THE OUTER WALLS</a></p>
 <p><a class="pl-ref" href="/patterns/columns-at-the-corners">212. COLUMNS AT THE CORNERS</a></p>
-<p><a class="pl-ref" href="/patterns/final-column-distribution">213. FINAL COLUMN DISTRIBUTION</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/final-column-distribution">213. FINAL COLUMN DISTRIBUTION</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/good-materials">← 207 Good Materials</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/roof-layout">209 Roof Layout →</a></p></article></div>
 </div>

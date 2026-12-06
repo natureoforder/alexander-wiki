@@ -23,5 +23,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/reception-welcomes-you">149. RECEPTION WELCOMES YOU</a></p>
 <p>150.     A PLACE TO WATT</p>
 <p><a class="pl-ref" href="/patterns/small-meeting-rooms">151. SMALL MEETING ROOMS</a></p>
-<p><a class="pl-ref" href="/patterns/half-private-office">152. HALF-PRIVATE OFFICE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/half-private-office">152. HALF-PRIVATE OFFICE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/bathing-room">← 144 Bathing Room</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/flexible-office-space">146 Flexible Office Space →</a></p></article></div>
 </div>

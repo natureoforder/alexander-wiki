@@ -44,5 +44,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/necklace-of-community-projects">45. NECKLACE OF COMMUNITY PROJECTS</a></p>
 <p><a class="pl-ref" href="/patterns/market-of-many-shops">46. MARKET OF MANY SHOPS</a></p>
 <p><a class="pl-ref" href="/patterns/health-center">47. HEALTH CENTER</a></p>
-<p><a class="pl-ref" href="/patterns/housing-in-between">48. HOUSING IN BETWEEN</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/housing-in-between">48. HOUSING IN BETWEEN</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/housing-hill">← 39 Housing Hill</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/work-community">41 Work Community →</a></p></article></div>
 </div>

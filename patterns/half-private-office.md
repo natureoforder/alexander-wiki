@@ -26,5 +26,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/old-age-cottage">155. OLD AGE COTTAGE</a></p>
 <p><a class="pl-ref" href="/patterns/settled-work">156. SETTLED WORK</a></p>
 <p><a class="pl-ref" href="/patterns/home-workshop">157. HOME WORKSHOP</a></p>
-<p><a class="pl-ref" href="/patterns/open-stairs">158. OPEN STAIRS</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/open-stairs">158. OPEN STAIRS</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/small-meeting-rooms">← 151 Small Meeting Rooms</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/rooms-to-rent">153 Rooms To Rent →</a></p></article></div>
 </div>

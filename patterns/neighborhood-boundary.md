@@ -30,5 +30,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/ring-roads">17. RING ROADS</a></p>
 <p><a class="pl-ref" href="/patterns/network-of-learning">18. NETWORK OF LEARNING</a></p>
 <p><a class="pl-ref" href="/patterns/web-of-shopping">19. WEB OF SHOPPING</a></p>
-<p><a class="pl-ref" href="/patterns/mini-buses">20. MINI-BUSES</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/mini-buses">20. MINI-BUSES</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/identifiable-neighborhood">← 14 Identifiable Neighborhood</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/web-of-public-transportation">16 Web Of Public Transportation →</a></p></article></div>
 </div>

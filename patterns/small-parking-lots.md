@@ -27,5 +27,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/positive-outdoor-space">106. POSITIVE OUTDOOR SPACE</a></p>
 <p><a class="pl-ref" href="/patterns/wings-of-light">107. WINGS OF LIGHT</a></p>
 <p><a class="pl-ref" href="/patterns/connected-buildings">108. CONNECTED BUILDINGS</a></p>
-<p><a class="pl-ref" href="/patterns/long-thin-house">109. LONG THIN HOUSE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/long-thin-house">109. LONG THIN HOUSE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/family-of-entrances">← 102 Family Of Entrances</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/site-repair">104 Site Repair →</a></p></article></div>
 </div>

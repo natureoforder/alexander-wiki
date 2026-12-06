@@ -27,5 +27,5 @@ layout: plain
 <p><a class="pl-ref" href="/patterns/sequence-of-sitting-spaces">142. SEQUENCE OF SITTING SPACES</a></p>
 <p><a class="pl-ref" href="/patterns/bed-cluster">143. BED CLUSTER</a></p>
 <p><a class="pl-ref" href="/patterns/bathing-room">144. BATHING ROOM</a></p>
-<p><a class="pl-ref" href="/patterns/bulk-storage">145. BULK STORAGE</a></p></article></div>
+<p><a class="pl-ref" href="/patterns/bulk-storage">145. BULK STORAGE</a></p><p class="pattern-nav pattern-nav-end"><a href="/patterns/zen-view">← 134 Zen View</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/couples-realm">136 Couple’s Realm →</a></p></article></div>
 </div>

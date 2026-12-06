@@ -16,5 +16,5 @@ layout: plain
 <p>Therefore:</p>
 <p><strong>Never furnish any place with chairs that are identically the same. Choose a variety of different chairs, some big, some small, some softer than others, some rockers, some very old, some new, with arms, without arms, some wicker, some wood, some cloth.</strong></p>
 <figure class="pl-figure"><img src="/assets/patterns/apl/page1159.jpg" width="237" height="126" alt="Illustration for Different Chairs" loading="lazy" /></figure><p class="pl-divider" aria-hidden="true">◆ ◆ ◆</p>
-<p>Where chairs are placed alone and where chain are gathered, reinforce the character of the places which the chain create with <a class="pl-ref" href="/patterns/pools-of-light">POOLS OF LIGHT (252)</a>, each local to the group of chain it marks….</p></article></div>
+<p>Where chairs are placed alone and where chain are gathered, reinforce the character of the places which the chain create with <a class="pl-ref" href="/patterns/pools-of-light">POOLS OF LIGHT (252)</a>, each local to the group of chain it marks….</p><p class="pattern-nav pattern-nav-end"><a href="/patterns/warm-colors">← 250 Warm Colors</a> · <a href="/patterns">All 253 patterns</a> · <a href="/patterns/pools-of-light">252 Pools Of Light →</a></p></article></div>
 </div>
