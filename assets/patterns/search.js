@@ -67,7 +67,7 @@
       t.hidden = !any && (words.length > 0 || stars !== null);
     });
     list.innerHTML = '';
-    if (words.length) shown.slice(0, 12).forEach(function (it) {
+    if (words.length || stars !== null) shown.slice(0, words.length ? 12 : shown.length).forEach(function (it) {
       var li = document.createElement('li');
       var a = document.createElement('a');
       a.href = it.link.getAttribute('href');
@@ -80,7 +80,7 @@
       list.appendChild(li);
     });
     buttons.forEach(function (x) { x.b.setAttribute('aria-pressed', String(x.n === stars)); });
-    if (!words.length && stars !== null) { count.textContent = shown.length + ' patterns with ' + starNames[stars] + ' · listed in the index below'; return; }
+    if (!words.length && stars !== null) { count.textContent = shown.length + ' patterns with ' + starNames[stars]; return; }
     count.textContent = words.length ? (shown.length === 1 ? '1 pattern · press Enter to open' : shown.length + ' patterns' + (shown.length > 12 ? ' · first 12 below, all in the index' : '')) : '';
   };
   var setStars = function (n) {
