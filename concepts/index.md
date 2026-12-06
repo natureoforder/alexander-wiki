@@ -43,6 +43,10 @@ Why do two places that serve the same purpose feel so different? And if we can r
 
 - <span class="concept-core" role="img" aria-label="Core concept" title="Core concept"></span> [Belonging](belonging.md) is the sense that the world is ours and we have a right to be in it.
 
+## What lies underneath
+
+- <span class="concept-core" role="img" aria-label="Core concept" title="Core concept"></span> [The “I”](the-i.md) is the one self-like ground Alexander came to think lies beneath things, which every living center opens onto.
+
 ## Making the work possible
 
 - [On-site design decisions](../notes/on-site-design-decisions.md) asks who can act when a builder discovers a better arrangement after the drawings have been agreed. [Original question about contractors](https://github.com/natureoforder/nature-of-order/issues/1)
